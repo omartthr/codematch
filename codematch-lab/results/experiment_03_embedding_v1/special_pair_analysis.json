@@ -1,0 +1,110 @@
+[
+  {
+    "case": "even vs odd predicate",
+    "embedding_cosine": 0.82888693,
+    "function_a": "filter_even_comprehension",
+    "function_b": "filter_odd_values",
+    "normalized_ast_similarity": 0.96551724,
+    "raw_ast_similarity": 0.96551724,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "copy vs in-place side effect",
+    "embedding_cosine": 0.81140935,
+    "function_a": "ascending_copy_sorted",
+    "function_b": "ascending_in_place",
+    "normalized_ast_similarity": 0.57894737,
+    "raw_ast_similarity": 0.73684211,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "first vs last duplicate index",
+    "embedding_cosine": 0.89151585,
+    "function_a": "find_first_index_for",
+    "function_b": "find_last_index",
+    "normalized_ast_similarity": 0.69306931,
+    "raw_ast_similarity": 0.77227723,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "misleading sum name but product body",
+    "embedding_cosine": 0.7455461,
+    "function_a": "sum_values_builtin",
+    "function_b": "sum_values_fast",
+    "normalized_ast_similarity": 0.47826087,
+    "raw_ast_similarity": 0.52173913,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "same simple AST, different call",
+    "embedding_cosine": 0.46287623,
+    "function_a": "sum_values_builtin",
+    "function_b": "any_truthy",
+    "normalized_ast_similarity": 0.94117647,
+    "raw_ast_similarity": 1.0,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "empty-input exception difference",
+    "embedding_cosine": 0.8033188,
+    "function_a": "average_values_builtin",
+    "function_b": "average_values_or_zero",
+    "normalized_ast_similarity": 0.82051282,
+    "raw_ast_similarity": 0.82051282,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "zero boundary difference",
+    "embedding_cosine": 0.85177875,
+    "function_a": "factorial_for",
+    "function_b": "factorial_positive_only",
+    "normalized_ast_similarity": 0.89655172,
+    "raw_ast_similarity": 0.98275862,
+    "source": "expanded_v1"
+  },
+  {
+    "case": "addition vs subtraction",
+    "embedding_cosine": 0.80019832,
+    "function_a": "add",
+    "function_b": "subtract",
+    "normalized_ast_similarity": 0.94117647,
+    "raw_ast_similarity": 0.94117647,
+    "source": "experiment_01_probe"
+  },
+  {
+    "case": "sum builtin vs loop",
+    "embedding_cosine": 0.68786848,
+    "function_a": "sum_builtin",
+    "function_b": "sum_loop",
+    "normalized_ast_similarity": 0.47826087,
+    "raw_ast_similarity": 0.52173913,
+    "source": "experiment_01_probe"
+  },
+  {
+    "case": "max builtin vs loop",
+    "embedding_cosine": 0.65237343,
+    "function_a": "max_builtin",
+    "function_b": "max_loop",
+    "normalized_ast_similarity": 0.34375,
+    "raw_ast_similarity": 0.375,
+    "source": "experiment_01_probe"
+  },
+  {
+    "case": "same behavior, different names",
+    "embedding_cosine": 0.6436972,
+    "function_a": "add",
+    "function_b": "add_renamed",
+    "normalized_ast_similarity": 1.0,
+    "raw_ast_similarity": 1.0,
+    "source": "experiment_01_probe"
+  },
+  {
+    "case": "index return vs boolean return",
+    "embedding_cosine": 0.68618423,
+    "function_a": "linear_search",
+    "function_b": "contains_value",
+    "normalized_ast_similarity": 0.44067797,
+    "raw_ast_similarity": 0.47457627,
+    "source": "experiment_01_probe"
+  }
+]

@@ -1,0 +1,2 @@
+-r requirements-embedding.txt
+streamlit==1.66.1

@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "contract_cases.jsonl": "cd6a73cd17479c71e65bf3e69b68ea91d189169d41c5972e70ddab8f547815a6",
+    "corpus.jsonl": "16f1811531a24919a7339886666fef91f38e7aacda2d66facc728a0c2c838a64",
+    "functions.py": "7b2762bf10b6af6b4019f0b6983d8aced16f36925d413bb3355006e0e1d1356e",
+    "qrels.jsonl": "382da3e334353fd7c32be1bd374b05b75e4a70b11ca50b9c84e921e48d17001a",
+    "queries.jsonl": "60063268b3de6400d0effeb4aa708c0aea65099c781b5f86edafc143c7243f36",
+    "split_manifest.json": "0ec0532b4d2ed16313d34e68344947185e3206dca07107c02977e7277c095dc2"
+  },
+  "candidate_pool": {
+    "candidates_per_query": 119,
+    "judgements_per_query": 119,
+    "labelling": "complete for every query/candidate pair except self",
+    "ranking": "full corpus except the query itself"
+  },
+  "category_count": 12,
+  "counts": {
+    "functions": 120,
+    "qrels": 2856,
+    "queries": 24
+  },
+  "dataset_id": "codematch_experiment_02_expanded_v1",
+  "family_count": 24,
+  "generated_by": "python -m codematch.expanded_benchmark",
+  "label_counts": {
+    "equivalent": 48,
+    "functionally_related": 168,
+    "non_equivalent": 2640
+  },
+  "schema_version": "1.0",
+  "source_revision": "expanded_v1",
+  "split_counts": {
+    "dev": 30,
+    "test": 30,
+    "train": 60
+  },
+  "unknown_policy": "Unknown is supported by the schema and excluded from every metric. This fully labelled version contains no unknown qrels."
+}

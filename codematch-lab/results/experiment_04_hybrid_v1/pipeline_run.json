@@ -1,0 +1,38 @@
+{
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9"
+  },
+  "pipeline": "Frozen Dataset/Artifacts -> Pinned CodeT5+ Smoke -> Name Ablations -> Embedding Top-K Retrieval -> Static Evidence -> Dev-only Weighted/RRF Reranking -> Evaluation/Bootstrap",
+  "result_files": [
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\baseline_freeze_manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\bootstrap_confidence_intervals.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\cache\\function_and_parameters_normalized\\embeddings.npz",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\cache\\function_and_parameters_normalized\\manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\cache\\function_name_normalized\\embeddings.npz",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\cache\\function_name_normalized\\manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\cache\\misleading_function_name\\embeddings.npz",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\cache\\misleading_function_name\\manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\candidate_recall.csv",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\dev_weight_selection.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\experiment_results.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\hybrid_error_analysis.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\hybrid_metrics.csv",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\hybrid_rankings.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\name_ablation_analysis.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\name_ablation_metrics.csv",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\name_ablation_rankings.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\pipeline_run.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\real_model_smoke_test.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\static_feature_manifest.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\transformation_manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\transformed_sources\\comments_docstrings_removed.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\transformed_sources\\function_and_parameters_normalized.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\transformed_sources\\function_name_normalized.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\transformed_sources\\misleading_function_name.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1\\transformed_sources\\original.jsonl"
+  ],
+  "results_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_04_hybrid_v1",
+  "status": "passed",
+  "total_duration_seconds": 25.975055
+}

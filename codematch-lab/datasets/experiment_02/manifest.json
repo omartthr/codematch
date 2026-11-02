@@ -1,0 +1,28 @@
+{
+  "artifacts": {
+    "corpus.jsonl": "c054dba2083243e42710b172da11c40539df1ef170f35ee708c63fb137672e43",
+    "qrels.jsonl": "40f5ca12c936978fd149259d719f2b2402ffb6afc620147b884c144f88e05386",
+    "queries.jsonl": "c26c9d8e454bddf6f1653b2c117957c539e1237632ed76d39b43f1e89756c450"
+  },
+  "counts": {
+    "functions": 20,
+    "qrels": 13,
+    "queries": 8
+  },
+  "dataset_id": "codematch_experiment_02_sanity_v1",
+  "generated_by": "python -m codematch.experiment02_data",
+  "legacy_label_mapping": {
+    "different": "non_equivalent",
+    "equivalent": "equivalent",
+    "similar_but_not_equivalent": "functionally_related"
+  },
+  "schema_version": "1.0",
+  "source_experiment": "experiment_01",
+  "source_files": {
+    "datasets/experiment_01/functions.py": "7332c8e17620f7c0ec2b757c9b7654765ef41761cc4fda6a9a426e83f1be372e",
+    "datasets/experiment_01/pairs.json": "e0f23679e737335038b24803a4151a8bf91c7d232ac1658eebaa46bd71b49f24"
+  },
+  "split": "sanity",
+  "split_policy": "Imported records are diagnostic sanity data. Future train/dev/test splits must keep content hashes, duplicate groups, and family IDs intact.",
+  "unknown_policy": "Explicit unknown and unjudged candidates are excluded from judged-only sanity metrics; they are not negative examples."
+}

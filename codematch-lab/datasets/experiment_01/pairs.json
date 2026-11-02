@@ -1,0 +1,15 @@
+[
+  {"a":"sum_builtin","b":"sum_builtin_copy","expected":"equivalent","assumptions":"Aynı Python ortamı ve sum davranışı; tüm girdiler."},
+  {"a":"add","b":"add_renamed","expected":"equivalent","assumptions":"+ işlemini destekleyen, yan etkisiz operandlar."},
+  {"a":"sum_builtin","b":"total_values","expected":"equivalent","assumptions":"Sonlu iterable; sum çağrısı hata vermez."},
+  {"a":"sum_builtin","b":"sum_loop","expected":"equivalent","assumptions":"Boş veya sayısal sonlu liste; eleman toplama sırası farkının kayan nokta sonucunu değiştirmediği durumlar."},
+  {"a":"add","b":"subtract","expected":"similar_but_not_equivalent","assumptions":"Sayısal operandlar; operatör farkı sonucu değiştirir."},
+  {"a":"add","b":"multiply","expected":"similar_but_not_equivalent","assumptions":"Sayısal operandlar; benzer yapı farklı işlem yapar."},
+  {"a":"linear_search","b":"linear_search_while","expected":"equivalent","assumptions":"Sonlu, indekslenebilir liste; eşitlik karşılaştırmaları yan etkisiz; ilk eşleşmenin indeksi veya -1."},
+  {"a":"linear_search","b":"contains_value","expected":"similar_but_not_equivalent","assumptions":"Aynı arama niyeti; biri indeks/-1, diğeri bool döndürür."},
+  {"a":"max_builtin","b":"max_loop","expected":"equivalent","assumptions":"Boş olmayan, dilimlenebilir sayısal liste; karşılaştırmalar yan etkisiz."},
+  {"a":"absolute_branch","b":"absolute_expression","expected":"equivalent","assumptions":"Karşılaştırma ve unary - destekleyen sayısal değerler."},
+  {"a":"first_or_none","b":"is_even","expected":"different","assumptions":"Normal geçerli girdiler; amaçlar ve çıktı anlamları farklı."},
+  {"a":"factorial","b":"greet","expected":"different","assumptions":"factorial negatif olmayan int, greet string alır; amaçlar farklı."},
+  {"a":"subtract","b":"multiply","expected":"similar_but_not_equivalent","assumptions":"Sayısal operandlar; aynı şekle rağmen farklı operatörler."}
+]

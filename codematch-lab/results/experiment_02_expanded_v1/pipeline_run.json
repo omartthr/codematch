@@ -1,0 +1,61 @@
+{
+  "dataset_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\datasets\\experiment_02\\expanded_v1",
+  "embedding_model_used": false,
+  "pipeline": "Dataset -> Function Extraction/Loading -> AST Similarity -> Candidate Ranking -> Evaluation -> Result Files",
+  "result_files": [
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1\\experiment_results.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1\\functional_validation.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1\\metrics.csv",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1\\normalized_ast_full_rankings.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1\\pipeline_run.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1\\raw_ast_full_rankings.jsonl"
+  ],
+  "results_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_02_expanded_v1",
+  "stages": [
+    {
+      "counts": {
+        "functions": 120,
+        "qrels": 2856,
+        "queries": 24
+      },
+      "duration_seconds": 0.22487439999986236,
+      "stage": "dataset_and_function_extraction",
+      "status": "passed"
+    },
+    {
+      "counts": {
+        "functions": 120,
+        "qrels": 2856,
+        "queries": 24,
+        "unknown_qrels": 0
+      },
+      "duration_seconds": 0.1070982000001095,
+      "stage": "dataset_validation_and_leakage_checks",
+      "status": "passed",
+      "warning_count": 0
+    },
+    {
+      "duration_seconds": 0.1579732000000149,
+      "stage": "controlled_functional_validation",
+      "status": "passed",
+      "summary": {
+        "equivalent_contract_checks": 228,
+        "executed_case_count": 276,
+        "failed": 0,
+        "function_count": 120,
+        "functions_with_cases": 120,
+        "hard_negative_counterexample_checks": 48,
+        "missing_case_count": 0,
+        "passed": 276
+      }
+    },
+    {
+      "comparison_count_per_method": 2856,
+      "duration_seconds": 0.6751591000002009,
+      "stage": "ast_similarity_full_corpus_ranking_and_evaluation",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "total_duration_seconds": 1.1651535999999396
+}

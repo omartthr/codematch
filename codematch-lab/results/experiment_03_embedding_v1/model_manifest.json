@@ -1,0 +1,147 @@
+{
+  "adapter": {
+    "adapter_id": "codet5p-110m-embedding-v1",
+    "device": "cpu",
+    "dimension": 256,
+    "dtype": "float32",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6"
+    },
+    "max_length": 360,
+    "model_id": "Salesforce/codet5p-110m-embedding",
+    "normalization": "model internal L2 + CodeMatch validation/re-normalization",
+    "pooling": "model CLS token -> learned linear projection",
+    "preprocessing": "original FunctionRecord.source_code; tokenizer truncation/padding",
+    "revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+    "trust_remote_code": true
+  },
+  "artifact_bytes": 441447711,
+  "artifact_count": 11,
+  "artifacts": {
+    "README.md": {
+      "bytes": 7553,
+      "sha256": "f130a12e24e473ae3f78d832e5992bddd1e7d5ccdb668243b6ff396e7c31b736"
+    },
+    "added_tokens.json": {
+      "bytes": 59,
+      "sha256": "dc2854298378a21c80ad67d1bb783f5a42a7092ed433e6fc443dbb414682dd0d"
+    },
+    "config.json": {
+      "bytes": 1055,
+      "sha256": "73ed2be0ac9917b56dca4df2b82b7c5c457ead20dac77c510f153d70c19aec5a"
+    },
+    "configuration_codet5p_embedding.py": {
+      "bytes": 2625,
+      "sha256": "8ab6299d4890dfc1ed2ef21f55e01387713d97b0b320f502785e36b2e32c15ef"
+    },
+    "merges.txt": {
+      "bytes": 294402,
+      "sha256": "4669d0db041f8870ff4320e3d5ed07c8a7a2deeb732ad349b8d17c21ddd1d06f"
+    },
+    "modeling_codet5p_embedding.py": {
+      "bytes": 1928,
+      "sha256": "6a1995630dd52775e1eebd40e4e36e39e4b2d445ea24852f41e1aea0cb52754e"
+    },
+    "pytorch_model.bin": {
+      "bytes": 439257889,
+      "sha256": "097d1bd8c5df11eb82aa5b750d208eee17d570babf94c77158279dc992c6829b"
+    },
+    "special_tokens_map.json": {
+      "bytes": 1035,
+      "sha256": "dd46c92da9962dd74a0c29ff860b7d643253c63e4b4e40860bffe5a14ff90c24"
+    },
+    "tokenizer.json": {
+      "bytes": 1368982,
+      "sha256": "8bcd9c99778a81a78d60e0b0049a7304919d49c8d592067e4ecf18c453785a1a"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1337,
+      "sha256": "3a40c2212f1f261462a4604781d1c8984090a7d9467ff6f3ad6d945d4d76ca64"
+    },
+    "vocab.json": {
+      "bytes": 510846,
+      "sha256": "8f1f0353a67cc54521111c8ca10f214ca4ccb8018b79126448e0ea95078c692e"
+    }
+  },
+  "config_summary": {
+    "auto_map": {
+      "AutoConfig": "configuration_codet5p_embedding.CodeT5pEmbeddingConfig",
+      "AutoModel": "modeling_codet5p_embedding.CodeT5pEmbeddingModel"
+    },
+    "d_model": 768,
+    "embed_dim": 256,
+    "model_type": "codet5p_embedding",
+    "num_heads": 12,
+    "num_layers": 12
+  },
+  "environment": {
+    "cache_environment": {
+      "HF_HOME": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\.runtime_cache\\huggingface",
+      "HF_MODULES_CACHE": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\.runtime_cache\\huggingface\\modules"
+    },
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "device_used": "cpu",
+    "logical_cpu_count": 12,
+    "physical_cpu_count": 10,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "process_rss_bytes_at_manifest": 679378944,
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "python": "3.11.9",
+    "total_physical_memory_bytes": 8301043712,
+    "versions": {
+      "numpy": "2.4.6",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6"
+    }
+  },
+  "experiment_settings": {
+    "batch_size": 8,
+    "device": "cpu",
+    "dtype": "float32",
+    "max_length": 360,
+    "normalization": "official F.normalize plus CodeMatch L2 validation",
+    "pooling": "official model CLS token projection",
+    "source_preprocessing": "unaltered FunctionRecord.source_code",
+    "test_split_used_for_tuning": false
+  },
+  "license": "bsd-3-clause",
+  "local_snapshot": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\models\\codet5p-110m-embedding\\d9f3a534af4252f04b10cd9f78e05037542d10f6",
+  "model_id": "Salesforce/codet5p-110m-embedding",
+  "revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+  "schema_version": "1.0",
+  "security": {
+    "custom_code_review": {
+      "approved_for_pinned_local_experiment": true,
+      "files": {
+        "configuration_codet5p_embedding.py": {
+          "dangerous_or_dynamic_calls": [],
+          "imports": [
+            "transformers.configuration_utils",
+            "transformers.utils"
+          ],
+          "sha256": "8ab6299d4890dfc1ed2ef21f55e01387713d97b0b320f502785e36b2e32c15ef"
+        },
+        "modeling_codet5p_embedding.py": {
+          "dangerous_or_dynamic_calls": [],
+          "imports": [
+            ".configuration_codet5p_embedding",
+            "torch",
+            "torch.nn.functional",
+            "transformers",
+            "transformers.modeling_outputs",
+            "typing"
+          ],
+          "sha256": "6a1995630dd52775e1eebd40e4e36e39e4b2d445ea24852f41e1aea0cb52754e"
+        }
+      },
+      "finding": "The pinned files define a Transformers config and a T5 encoder subclass with a linear projection and F.normalize. No filesystem, network, subprocess, eval, exec, or dynamic call was found. Approval does not extend to another revision.",
+      "review_type": "AST static inventory plus human source inspection"
+    },
+    "policy": "Custom model code is loaded only from this local snapshot pinned to the recorded commit. Every required artifact is SHA-256 recorded.",
+    "trust_remote_code_required": true
+  }
+}

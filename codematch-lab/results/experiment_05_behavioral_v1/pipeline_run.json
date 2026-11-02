@@ -1,0 +1,17 @@
+{
+  "performance_timing_intentionally_omitted": true,
+  "pipeline": "Frozen CodeT5+ Top-10 -> Trust/Domain Eligibility -> CodeMatch JSON Worker -> Return/Type/Exception/Mutation Comparison -> Classification -> JSONL/Metrics",
+  "result_files": [
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\baseline_freeze_manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\behavioral_cases.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\behavioral_results.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\counterexamples.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\execution_results.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\experiment_results.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\metrics.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\pipeline_run.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1\\security_policy.json"
+  ],
+  "results_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_05_behavioral_v1",
+  "status": "passed"
+}

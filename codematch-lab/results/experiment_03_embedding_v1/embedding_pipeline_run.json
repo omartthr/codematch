@@ -1,0 +1,51 @@
+{
+  "dataset_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\datasets\\experiment_02\\expanded_v1",
+  "fake_adapter_used_for_results": false,
+  "model_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\models\\codet5p-110m-embedding\\d9f3a534af4252f04b10cd9f78e05037542d10f6",
+  "pipeline": "Frozen Dataset -> Pinned CodeT5+ -> Real CPU Smoke -> Embeddings/Cache -> Exact Cosine Full Ranking -> General/Strict Evaluation -> AST Comparison",
+  "real_model_executed": true,
+  "result_files": [
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\ast_vs_embedding_comparison.csv",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\cache\\embedding_cache_manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\cache\\embeddings.npz",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\embedding_experiment_results.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\embedding_metrics.csv",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\embedding_rankings.jsonl",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\model_manifest.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\real_model_smoke_test.json",
+    "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1\\special_pair_analysis.json"
+  ],
+  "results_dir": "C:\\Users\\lenovo\\OneDrive\\Desktop\\CodeMatch\\codematch-lab\\results\\experiment_03_embedding_v1",
+  "stages": [
+    {
+      "artifact_count": 11,
+      "duration_seconds": 1.4267013000062434,
+      "revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+      "stage": "pinned_model_artifact_validation",
+      "status": "passed"
+    },
+    {
+      "adapter_load_seconds": 1.0202246000117157,
+      "duration_seconds": 17.623260500011384,
+      "stage": "real_model_load",
+      "status": "passed"
+    },
+    {
+      "dimension": 256,
+      "duration_seconds": 0.5340505000058329,
+      "max_batch_single_absolute_delta": 6.705522537231445e-08,
+      "stage": "real_cpu_smoke_dimension_norm_batch_single",
+      "status": "passed"
+    },
+    {
+      "cache_hit": false,
+      "comparison_count": 2856,
+      "duration_seconds": 22.02513560000807,
+      "function_count": 120,
+      "stage": "real_embedding_full_corpus_ranking_and_evaluation",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "total_duration_seconds": 41.800674199999776
+}

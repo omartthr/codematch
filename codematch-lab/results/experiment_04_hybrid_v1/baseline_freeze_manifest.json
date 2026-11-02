@@ -1,0 +1,32 @@
+{
+  "dataset_artifacts": {
+    "contract_cases.jsonl": "cd6a73cd17479c71e65bf3e69b68ea91d189169d41c5972e70ddab8f547815a6",
+    "corpus.jsonl": "16f1811531a24919a7339886666fef91f38e7aacda2d66facc728a0c2c838a64",
+    "functions.py": "7b2762bf10b6af6b4019f0b6983d8aced16f36925d413bb3355006e0e1d1356e",
+    "qrels.jsonl": "382da3e334353fd7c32be1bd374b05b75e4a70b11ca50b9c84e921e48d17001a",
+    "queries.jsonl": "60063268b3de6400d0effeb4aa708c0aea65099c781b5f86edafc143c7243f36",
+    "split_manifest.json": "0ec0532b4d2ed16313d34e68344947185e3206dca07107c02977e7277c095dc2"
+  },
+  "experiment01_02_03_modified": false,
+  "experiment02_ast_artifacts": {
+    "experiment_results.json": "ae9fb86761d43794ab52691bb87e89530a5a1c562ddf9c633a84cc32f700f70c",
+    "functional_validation.json": "5dde37f14bb943eb034ab6771d5093db917b92357f57161b68bcd9656064f68d",
+    "metrics.csv": "b0ce112c4bf19856530cfc942dab74a402e8dfcc728fdcc4a1a53fb812e03b2f",
+    "normalized_ast_full_rankings.jsonl": "4ce3cc2fa2efc166333fa90d456572f6796a544374bd0c038a43b80c4fc2fd9a",
+    "pipeline_run.json": "de169a3af876299806e8c40718a79a81e907e0e74ac574e83f11bb8fb7c45f0d",
+    "raw_ast_full_rankings.jsonl": "1400e62915f1fa076683c771693b81642eb9c0bffa3254f99e22075ddcb57b59"
+  },
+  "experiment03_artifacts": {
+    "ast_vs_embedding_comparison.csv": "69b0ec0352bad5988d914bb6c302263a0ccc332ada6546b9279d5340396cc87a",
+    "cache/embedding_cache_manifest.json": "0fb7e9f44d54e89c20422381ba82a39156282dfdc4c6aaa335137b35a7b77baa",
+    "cache/embeddings.npz": "abdecca8632288c06f42359ab50aef2bddd4cc5e53e5fb264c370a9742f85789",
+    "embedding_experiment_results.json": "ebb255a1de887b398e053ba9f5022042ea05fd00e9b04eef5d8a9dd3dcbb1837",
+    "embedding_metrics.csv": "c0e80b4973bf42f537ec09127db633e54182377d468198bb5ce61ddf32aece6b",
+    "embedding_pipeline_run.json": "d9a58a1a29710607e07bcb37771e30019ca861291b18d13521d77e669aecd7b0",
+    "embedding_rankings.jsonl": "4e843e40e5f5f463c48b64d1433bdd5e73437eada5ee2f9833f9757a0c0ed9a2",
+    "model_manifest.json": "1a125a5d6868dc45d114481cb61a276a1325915488413ece2d2d2e19633b933f",
+    "real_model_smoke_test.json": "b376343c030b77f7a707cb26dc71fe8e0b787b5e18fd881fe28c2c17f62f40d9",
+    "special_pair_analysis.json": "2332f4a63eaa605a7de4a52e9dc85e6696c3b51b4d5c82f1848b50b79539613d"
+  },
+  "model_revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6"
+}

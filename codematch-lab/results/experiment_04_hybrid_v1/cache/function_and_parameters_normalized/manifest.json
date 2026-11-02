@@ -1,0 +1,41 @@
+{
+  "batch_size": 8,
+  "cache_schema_version": 2,
+  "corpus_sha256": "3f4a2f073fdb586d93fd75f37bb2adfd29b8ae4436650608d40d48de01eb7900",
+  "dimension": 256,
+  "encoding_stats": {
+    "batch_count": 15,
+    "batch_inference_seconds": [
+      1.5418983999988995,
+      1.4015324999927543,
+      1.3652164000086486,
+      1.321007999998983,
+      1.0055113999987952,
+      1.3564016000018455,
+      1.7675591000006534,
+      1.3627220000053057,
+      1.1498868000053335,
+      1.1376809000066714,
+      1.1825826999993296,
+      1.4765827999945031,
+      1.2550255999958608,
+      1.982402000008733,
+      1.7936948999995366
+    ],
+    "batch_size": 8,
+    "inference_seconds": 21.220970100010163,
+    "input_count": 120,
+    "max_length": 360,
+    "token_count_max": 92,
+    "token_count_mean": 40.541666666666664,
+    "token_count_min": 18,
+    "truncated_count": 0
+  },
+  "function_count": 120,
+  "max_length": 360,
+  "model_revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+  "original_encode_seconds": 21.222807199999806,
+  "preprocessing": "function_and_parameters_normalized",
+  "variant": "function_and_parameters_normalized",
+  "vector_sha256": "602e941ae0acba4d87807b2b1ad3211222ffd68896c89f41537764e30804a07b"
+}

@@ -1,0 +1,41 @@
+{
+  "add_subtract_cosine": 0.7921876907348633,
+  "batch_norms": [
+    1.0,
+    1.0
+  ],
+  "batch_run_stats": {
+    "batch_count": 1,
+    "batch_inference_seconds": [
+      0.2901340000098571
+    ],
+    "batch_size": 8,
+    "inference_seconds": 0.29469419999804813,
+    "input_count": 2,
+    "max_length": 360,
+    "token_count_max": 16,
+    "token_count_mean": 16.0,
+    "token_count_min": 16,
+    "truncated_count": 0
+  },
+  "batch_shape": [
+    2,
+    256
+  ],
+  "batch_single_tolerance": 1e-05,
+  "dimension": 256,
+  "fake_adapter_used": false,
+  "finite": true,
+  "max_batch_single_absolute_delta": 6.705522537231445e-08,
+  "model_load_seconds": 1.0202246000117157,
+  "passed": true,
+  "real_model": true,
+  "single_norms": [
+    1.0,
+    1.0
+  ],
+  "single_shape": [
+    2,
+    256
+  ]
+}

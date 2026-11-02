@@ -1,0 +1,1696 @@
+{
+  "embedding_ast_rrf": {
+    "hard_negative_mean_rank": 3.66666667,
+    "hard_negative_median_rank": 3.0,
+    "hard_negative_top5_count": 39,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 8,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.375
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.8
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.83333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.8
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": -0.8
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.33333333
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 19,
+    "unchanged_query_count": 5
+  },
+  "embedding_ast_weighted": {
+    "hard_negative_mean_rank": 3.66666667,
+    "hard_negative_median_rank": 3.5,
+    "hard_negative_top5_count": 39,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.3
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 12,
+    "unchanged_query_count": 12
+  },
+  "embedding_io_side_effect_rrf": {
+    "hard_negative_mean_rank": 4.29166667,
+    "hard_negative_median_rank": 4.0,
+    "hard_negative_top5_count": 30,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.05
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.8
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": -0.83333333
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 7,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.35714286
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 11,
+    "unchanged_query_count": 13
+  },
+  "embedding_io_side_effect_weighted": {
+    "hard_negative_mean_rank": 4.0625,
+    "hard_negative_median_rank": 4.0,
+    "hard_negative_top5_count": 36,
+    "improved_query_count": 1,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": 0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 5,
+    "unchanged_query_count": 18
+  },
+  "embedding_only": {
+    "hard_negative_mean_rank": 4.375,
+    "hard_negative_median_rank": 4.0,
+    "hard_negative_top5_count": 37,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 0,
+    "unchanged_query_count": 24
+  },
+  "embedding_operator_api_rrf": {
+    "hard_negative_mean_rank": 4.27083333,
+    "hard_negative_median_rank": 3.0,
+    "hard_negative_top5_count": 36,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 9,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.38888889
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.3
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 10,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.9
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.13333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 12,
+    "unchanged_query_count": 12
+  },
+  "embedding_operator_api_weighted": {
+    "hard_negative_mean_rank": 4.08333333,
+    "hard_negative_median_rank": 3.5,
+    "hard_negative_top5_count": 37,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.3
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 7,
+    "unchanged_query_count": 17
+  },
+  "full_hybrid_rrf": {
+    "hard_negative_mean_rank": 4.29166667,
+    "hard_negative_median_rank": 3.0,
+    "hard_negative_top5_count": 35,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 13,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.42307692
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.33333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 7,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": -0.85714286
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.8
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 11,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.90909091
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 11,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": -0.90909091
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.33333333
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 16,
+    "unchanged_query_count": 8
+  },
+  "full_hybrid_weighted": {
+    "hard_negative_mean_rank": 3.70833333,
+    "hard_negative_median_rank": 3.0,
+    "hard_negative_top5_count": 40,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.05
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.25
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.08333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.16666667
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 8,
+    "unchanged_query_count": 16
+  },
+  "normalized_ast_only": {
+    "hard_negative_mean_rank": 25.22916667,
+    "hard_negative_median_rank": 8.5,
+    "hard_negative_top5_count": 19,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": -0.83333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 7,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": -0.85714286
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": -0.3
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 93,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.48924731
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 12,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": -0.91666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 77,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": -0.98701299
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 19,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": -0.94736842
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 31,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": -0.96774194
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 55,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.98181818
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 52,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.98076923
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 7,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": -0.85714286
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 35,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": -0.97142857
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 14,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.17857143
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 11,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.40909091
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 7,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": -0.35714286
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 58,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.48275862
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 32,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": -0.96875
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 53,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": -0.98113208
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 60,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.98333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 80,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.9875
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 66,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": -0.98484848
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 88,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.3219697
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 4,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": -0.75
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": -0.66666667
+      }
+    ],
+    "regressed_query_count": 24,
+    "unchanged_query_count": 0
+  },
+  "raw_ast_only": {
+    "hard_negative_mean_rank": 17.79166667,
+    "hard_negative_median_rank": 8.0,
+    "hard_negative_top5_count": 20,
+    "improved_query_count": 0,
+    "per_query": [
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 3,
+        "query_id": "exp02x:q:algorithms:factorial",
+        "reciprocal_rank_delta": -0.66666667
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:algorithms:fibonacci",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 5,
+        "query_id": "exp02x:q:collections:merge_dict_right",
+        "reciprocal_rank_delta": -0.3
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 73,
+        "query_id": "exp02x:q:collections:union_preserve_order",
+        "reciprocal_rank_delta": -0.48630137
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 6,
+        "query_id": "exp02x:q:conditionals:closed_range",
+        "reciprocal_rank_delta": -0.83333333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:conditionals:leap_year",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 40,
+        "query_id": "exp02x:q:conversion:flatten_one_level",
+        "reciprocal_rank_delta": -0.975
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 24,
+        "query_id": "exp02x:q:conversion:strings_to_ints",
+        "reciprocal_rank_delta": -0.95833333
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 13,
+        "query_id": "exp02x:q:filter:even_values",
+        "reciprocal_rank_delta": -0.92307692
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 19,
+        "query_id": "exp02x:q:filter:positive_values",
+        "reciprocal_rank_delta": -0.94736842
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 10,
+        "query_id": "exp02x:q:frequency:character_counts",
+        "reciprocal_rank_delta": -0.9
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 11,
+        "query_id": "exp02x:q:frequency:count_truthy",
+        "reciprocal_rank_delta": -0.90909091
+      },
+      {
+        "baseline_first_equivalent_rank": 4,
+        "method_first_equivalent_rank": 11,
+        "query_id": "exp02x:q:minmax:max_values",
+        "reciprocal_rank_delta": -0.15909091
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 10,
+        "query_id": "exp02x:q:minmax:min_values",
+        "reciprocal_rank_delta": -0.4
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 17,
+        "query_id": "exp02x:q:numeric:average_values",
+        "reciprocal_rank_delta": -0.44117647
+      },
+      {
+        "baseline_first_equivalent_rank": 2,
+        "method_first_equivalent_rank": 69,
+        "query_id": "exp02x:q:numeric:sum_values",
+        "reciprocal_rank_delta": -0.48550725
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 32,
+        "query_id": "exp02x:q:search:count_occurrences",
+        "reciprocal_rank_delta": -0.96875
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 2,
+        "query_id": "exp02x:q:search:first_index",
+        "reciprocal_rank_delta": -0.5
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 52,
+        "query_id": "exp02x:q:sorting:ascending_copy",
+        "reciprocal_rank_delta": -0.98076923
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 69,
+        "query_id": "exp02x:q:sorting:unique_preserve_order",
+        "reciprocal_rank_delta": -0.98550725
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 104,
+        "query_id": "exp02x:q:string:normalize_whitespace",
+        "reciprocal_rank_delta": -0.99038462
+      },
+      {
+        "baseline_first_equivalent_rank": 3,
+        "method_first_equivalent_rank": 30,
+        "query_id": "exp02x:q:string:palindrome_exact",
+        "reciprocal_rank_delta": -0.3
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 11,
+        "query_id": "exp02x:q:validation:balanced_parentheses",
+        "reciprocal_rank_delta": -0.90909091
+      },
+      {
+        "baseline_first_equivalent_rank": 1,
+        "method_first_equivalent_rank": 1,
+        "query_id": "exp02x:q:validation:simple_email",
+        "reciprocal_rank_delta": 0.0
+      }
+    ],
+    "regressed_query_count": 23,
+    "unchanged_query_count": 1
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "comparison_policy": {
+    "bool_vs_int": "incompatible despite Python equality",
+    "compare_input_mutation": true,
+    "compare_observable_input_state": true,
+    "exception_message": "diagnostic only unless contract explicitly requests a substring",
+    "float_absolute_tolerance": 1e-12,
+    "float_relative_tolerance": 1e-09,
+    "infinity": "equal only for the same sign",
+    "minimum_in_domain_cases": 1,
+    "nan": "equal only when both are NaN",
+    "type_compatibility": "exact"
+  },
+  "default_deny": true,
+  "execution_policy": {
+    "allow_untrusted_code": false,
+    "default_deny": true,
+    "require_verified_local_fixture": true,
+    "timeout_seconds": 2.0,
+    "worker_is_os_sandbox": false
+  },
+  "fixed_fixture_loading": "The worker compiles only the exact SHA-pinned local functions.py after AST checks with restricted builtins. No caller-controlled source/path reaches compilation.",
+  "limitations": [
+    "A process boundary and timeout are not an OS/container sandbox.",
+    "Filesystem, network, child-process and CPU/RAM restrictions are not implemented.",
+    "Therefore personal, adaptive and external repository code remains blocked."
+  ],
+  "pickle_or_eval_for_inputs": false,
+  "production_fixture_count": 120,
+  "registry_entry_count": 136,
+  "sandbox_claim": false,
+  "source_or_module_path_from_json": false,
+  "timeout_seconds_per_case_pair": 2.0,
+  "trusted_sources": [
+    "one fixed expanded-v1 local fixture artifact",
+    "code-defined unit fixtures"
+  ],
+  "untrusted_execution": false,
+  "worker": "CodeMatch-owned short-lived Python process with JSON stdin/stdout"
+}

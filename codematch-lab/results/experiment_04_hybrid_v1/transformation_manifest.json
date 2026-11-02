@@ -1,0 +1,27 @@
+{
+  "comments_docstrings_removed": {
+    "behavior_claim": "comments/docstrings removed and syntax checked; __doc__ introspection is outside the behavior claim",
+    "changed_function_count": 0,
+    "corpus_sha256": "dc3f35f2c5cffa65fa889dc2f4519ed1022c455ea1680d3a183e710ee4171a37"
+  },
+  "function_and_parameters_normalized": {
+    "behavior_claim": "identifier-only transformation with recursive self-reference updates; syntax checked, not a general semantic proof",
+    "changed_function_count": 120,
+    "corpus_sha256": "3f4a2f073fdb586d93fd75f37bb2adfd29b8ae4436650608d40d48de01eb7900"
+  },
+  "function_name_normalized": {
+    "behavior_claim": "identifier-only transformation with recursive self-reference updates; syntax checked, not a general semantic proof",
+    "changed_function_count": 120,
+    "corpus_sha256": "40f25721fd69b53a9e403a621566308c8d720e6c183c688f28e6b58216de4a8a"
+  },
+  "misleading_function_name": {
+    "behavior_claim": "identifier-only transformation with recursive self-reference updates; syntax checked, not a general semantic proof",
+    "changed_function_count": 120,
+    "corpus_sha256": "693c86c04ae419e2c79115fbadca7be15974efd788c0d147b488355f08fb0179"
+  },
+  "original": {
+    "behavior_claim": "unchanged source",
+    "changed_function_count": 0,
+    "corpus_sha256": "dc3f35f2c5cffa65fa889dc2f4519ed1022c455ea1680d3a183e710ee4171a37"
+  }
+}

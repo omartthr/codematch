@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "adapter_fingerprint": "d65dc31ac4a3c46f29335bf2379f5449c564bc5ccd7ae80fbe91e6104141af75",
+    "corpus_sha256": "16f1811531a24919a7339886666fef91f38e7aacda2d66facc728a0c2c838a64",
+    "dataset_id": "codematch_experiment_02_expanded_v1",
+    "function_ids_sha256": "b2f69d4d10b67cd6fa530e266ccbcd12bb8854a24e1d0a7639c92b68611e8523"
+  },
+  "dimension": 256,
+  "dtype": "float32",
+  "extra": {
+    "encode_seconds": 18.537115799990715,
+    "encoding_stats": {
+      "batch_count": 15,
+      "batch_inference_seconds": [
+        1.462371699992218,
+        1.4765740000002552,
+        1.4614672000025166,
+        1.2513567999994848,
+        0.969643399992492,
+        1.1816351000015857,
+        1.6596757999941474,
+        1.210715799999889,
+        0.873492200000328,
+        1.040960800004541,
+        0.8306098000030033,
+        1.266974800004391,
+        1.0847453999886056,
+        1.3947227000026032,
+        1.2454704000119818
+      ],
+      "batch_size": 8,
+      "inference_seconds": 18.535599800001364,
+      "input_count": 120,
+      "max_length": 360,
+      "token_count_max": 91,
+      "token_count_mean": 38.18333333333333,
+      "token_count_min": 17,
+      "truncated_count": 0
+    },
+    "fake_adapter_used": false,
+    "real_model": true
+  },
+  "function_count": 120,
+  "model_info": {
+    "adapter_id": "codet5p-110m-embedding-v1",
+    "device": "cpu",
+    "dimension": 256,
+    "dtype": "float32",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6"
+    },
+    "max_length": 360,
+    "model_id": "Salesforce/codet5p-110m-embedding",
+    "normalization": "model internal L2 + CodeMatch validation/re-normalization",
+    "pooling": "model CLS token -> learned linear projection",
+    "preprocessing": "original FunctionRecord.source_code; tokenizer truncation/padding",
+    "revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+    "trust_remote_code": true
+  },
+  "schema_version": "1.0",
+  "vector_file": "embeddings.npz",
+  "vector_file_sha256": "abdecca8632288c06f42359ab50aef2bddd4cc5e53e5fb264c370a9742f85789"
+}

@@ -1,0 +1,57 @@
+{
+  "behavioral_comparison_case_count": 762,
+  "behavioral_precision_on_tested_cases": 0.9411764705882353,
+  "blocked_candidate_count": 0,
+  "compatible_candidate_count": 51,
+  "counterexample_count": 396,
+  "counterexample_detection_count": 115,
+  "counterexample_detection_rate": 0.9745762711864406,
+  "definitions": {
+    "behavioral_precision_on_tested_cases": "equivalent qrels among reliable compatible_on_tested_inputs predictions",
+    "counterexample_detection_rate": "reliably classified non-equivalent retrieved pairs marked incompatible",
+    "exclusions": "blocked, insufficient-evidence, and execution-error results are not compatibility negatives and are excluded from precision/error denominators",
+    "execution_eligibility_rate": "trusted and v1 domain/arity-compatible candidates divided by all retrieved candidates",
+    "false_acceptance": "non-equivalent qrel classified compatible_on_tested_inputs",
+    "false_rejection": "equivalent qrel classified incompatible",
+    "top10_candidate_recall": "macro fraction of strict-equivalent qrels present in frozen embedding Top-10"
+  },
+  "executed_candidate_count": 166,
+  "execution_eligibility_rate": 0.6916666666666667,
+  "execution_eligible_candidate_count": 166,
+  "execution_error_count": 0,
+  "failed_behavioral_case_count": 396,
+  "false_acceptance_count": 3,
+  "false_acceptance_pairs": [
+    {
+      "candidate_id": "exp02x:python:max_instead_of_min",
+      "query_id": "exp02x:q:minmax:max_values"
+    },
+    {
+      "candidate_id": "exp02x:python:min_instead_of_max",
+      "query_id": "exp02x:q:minmax:min_values"
+    },
+    {
+      "candidate_id": "exp02x:python:first_occurrence_index",
+      "query_id": "exp02x:q:search:first_index"
+    }
+  ],
+  "false_rejection_count": 0,
+  "false_rejection_pairs": [],
+  "hard_negative_detection_count": 47,
+  "hard_negative_detection_rate": 1.0,
+  "hard_negative_reliable_count": 47,
+  "incompatible_candidate_count": 115,
+  "incompatible_ground_truth_reliable_count": 118,
+  "insufficient_evidence_count": 74,
+  "query_count": 24,
+  "reliable_classified_candidate_count": 166,
+  "retrieved_candidate_count": 240,
+  "retrieved_candidates_per_query": 10,
+  "status_counts": {
+    "compatible_on_tested_inputs": 51,
+    "incompatible": 115,
+    "insufficient_evidence": 74
+  },
+  "top10_strict_candidate_recall": 1.0,
+  "true_acceptance_count": 48
+}

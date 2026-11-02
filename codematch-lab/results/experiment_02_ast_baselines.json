@@ -1,0 +1,390 @@
+{
+  "dataset_id": "codematch_experiment_02_sanity_v1",
+  "evaluation_scope": {
+    "judged_only": true,
+    "note": "Unknown and unjudged candidates are excluded. Queries without a positive judgement are reported but omitted from macro metrics.",
+    "query_count": 8
+  },
+  "methods": {
+    "normalized_ast": {
+      "evaluated_query_count": 6,
+      "judged_only": true,
+      "mrr": 1.0,
+      "ndcg_at_k": {
+        "1": 0.888888888888889,
+        "3": 0.9661179301650845,
+        "5": 0.9661179301650845,
+        "10": 0.9661179301650845
+      },
+      "per_query": {
+        "exp02:q:absolute_branch": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 1,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.3333333333333333,
+            "5": 0.2,
+            "10": 0.1
+          },
+          "query_id": "exp02:q:absolute_branch",
+          "ranked_candidate_count": 1,
+          "recall_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 1
+        },
+        "exp02:q:add": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 3,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 0.6,
+            "10": 0.3
+          },
+          "query_id": "exp02:q:add",
+          "ranked_candidate_count": 3,
+          "recall_at_k": {
+            "1": 0.3333333333333333,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 3
+        },
+        "exp02:q:linear_search": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 2,
+          "ndcg_at_k": {
+            "1": 0.3333333333333333,
+            "3": 0.7967075809905066,
+            "5": 0.7967075809905066,
+            "10": 0.7967075809905066
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.6666666666666666,
+            "5": 0.4,
+            "10": 0.2
+          },
+          "query_id": "exp02:q:linear_search",
+          "ranked_candidate_count": 2,
+          "recall_at_k": {
+            "1": 0.5,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 2
+        },
+        "exp02:q:max_builtin": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 1,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.3333333333333333,
+            "5": 0.2,
+            "10": 0.1
+          },
+          "query_id": "exp02:q:max_builtin",
+          "ranked_candidate_count": 1,
+          "recall_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 1
+        },
+        "exp02:q:subtract": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 1,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.3333333333333333,
+            "5": 0.2,
+            "10": 0.1
+          },
+          "query_id": "exp02:q:subtract",
+          "ranked_candidate_count": 1,
+          "recall_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 1
+        },
+        "exp02:q:sum_builtin": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 3,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 0.6,
+            "10": 0.3
+          },
+          "query_id": "exp02:q:sum_builtin",
+          "ranked_candidate_count": 3,
+          "recall_at_k": {
+            "1": 0.3333333333333333,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 3
+        }
+      },
+      "precision_at_k": {
+        "1": 1.0,
+        "3": 0.6111111111111112,
+        "5": 0.3666666666666667,
+        "10": 0.18333333333333335
+      },
+      "query_count": 8,
+      "recall_at_k": {
+        "1": 0.6944444444444443,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "skipped_no_positive": 2,
+      "unknown_judgement_count": 0
+    },
+    "raw_ast": {
+      "evaluated_query_count": 6,
+      "judged_only": true,
+      "mrr": 1.0,
+      "ndcg_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "per_query": {
+        "exp02:q:absolute_branch": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 1,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.3333333333333333,
+            "5": 0.2,
+            "10": 0.1
+          },
+          "query_id": "exp02:q:absolute_branch",
+          "ranked_candidate_count": 1,
+          "recall_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 1
+        },
+        "exp02:q:add": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 3,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 0.6,
+            "10": 0.3
+          },
+          "query_id": "exp02:q:add",
+          "ranked_candidate_count": 3,
+          "recall_at_k": {
+            "1": 0.3333333333333333,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 3
+        },
+        "exp02:q:linear_search": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 2,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.6666666666666666,
+            "5": 0.4,
+            "10": 0.2
+          },
+          "query_id": "exp02:q:linear_search",
+          "ranked_candidate_count": 2,
+          "recall_at_k": {
+            "1": 0.5,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 2
+        },
+        "exp02:q:max_builtin": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 1,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.3333333333333333,
+            "5": 0.2,
+            "10": 0.1
+          },
+          "query_id": "exp02:q:max_builtin",
+          "ranked_candidate_count": 1,
+          "recall_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 1
+        },
+        "exp02:q:subtract": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 1,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 0.3333333333333333,
+            "5": 0.2,
+            "10": 0.1
+          },
+          "query_id": "exp02:q:subtract",
+          "ranked_candidate_count": 1,
+          "recall_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 1
+        },
+        "exp02:q:sum_builtin": {
+          "filtered_unjudged_count": 0,
+          "filtered_unknown_count": 0,
+          "judged_candidate_count": 3,
+          "ndcg_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "1": 1.0,
+            "3": 1.0,
+            "5": 0.6,
+            "10": 0.3
+          },
+          "query_id": "exp02:q:sum_builtin",
+          "ranked_candidate_count": 3,
+          "recall_at_k": {
+            "1": 0.3333333333333333,
+            "3": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "reciprocal_rank": 1.0,
+          "relevant_count": 3
+        }
+      },
+      "precision_at_k": {
+        "1": 1.0,
+        "3": 0.6111111111111112,
+        "5": 0.3666666666666667,
+        "10": 0.18333333333333335
+      },
+      "query_count": 8,
+      "recall_at_k": {
+        "1": 0.6944444444444443,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "skipped_no_positive": 2,
+      "unknown_judgement_count": 0
+    }
+  }
+}

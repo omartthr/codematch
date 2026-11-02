@@ -1,0 +1,147 @@
+{
+  "artifacts": {
+    "cases": "behavioral_cases.jsonl",
+    "counterexamples": "counterexamples.jsonl",
+    "executions": "execution_results.jsonl",
+    "freeze": "baseline_freeze_manifest.json",
+    "metrics": "metrics.json",
+    "pair_results": "behavioral_results.jsonl",
+    "security": "security_policy.json"
+  },
+  "case_generation": {
+    "category_counts": {
+      "boundary_input": 3,
+      "duplicate_values": 14,
+      "empty_input": 17,
+      "exception_triggering_input": 7,
+      "mutation_sensitive_input": 5,
+      "negative_values": 8,
+      "normal_input": 49,
+      "single_element_input": 7
+    },
+    "family_count": 24,
+    "generation": "deterministic aggregation of frozen family contract and counterexample cases",
+    "leakage_warning": "The curated contract_cases artifact was authored with benchmark family knowledge. Qrel labels are not copied into predictions, but evaluation is diagnostic rather than an independently annotated blind benchmark.",
+    "unique_family_case_count": 110
+  },
+  "codematch_runtime_generated_results": true,
+  "dataset": {
+    "dataset_id": "codematch_experiment_02_expanded_v1",
+    "function_count": 120,
+    "query_count": 24,
+    "top_k": 10
+  },
+  "embedding_source": "frozen Experiment 03 ranking and similarity artifact",
+  "environment": {
+    "platform_system": "Windows",
+    "python": "3.11.9"
+  },
+  "experiment_id": "experiment_05_behavioral_v1",
+  "methodological_limitations": [
+    "Finite passing cases establish compatibility only on tested inputs.",
+    "Curated family counterexamples make this a diagnostic benchmark, not blind evaluation.",
+    "Qrels are used only after prediction for metrics, never copied into behavioral status.",
+    "Candidates outside the explicit v1 input-domain map receive insufficient_evidence."
+  ],
+  "metrics": {
+    "behavioral_comparison_case_count": 762,
+    "behavioral_precision_on_tested_cases": 0.9411764705882353,
+    "blocked_candidate_count": 0,
+    "compatible_candidate_count": 51,
+    "counterexample_count": 396,
+    "counterexample_detection_count": 115,
+    "counterexample_detection_rate": 0.9745762711864406,
+    "definitions": {
+      "behavioral_precision_on_tested_cases": "equivalent qrels among reliable compatible_on_tested_inputs predictions",
+      "counterexample_detection_rate": "reliably classified non-equivalent retrieved pairs marked incompatible",
+      "exclusions": "blocked, insufficient-evidence, and execution-error results are not compatibility negatives and are excluded from precision/error denominators",
+      "execution_eligibility_rate": "trusted and v1 domain/arity-compatible candidates divided by all retrieved candidates",
+      "false_acceptance": "non-equivalent qrel classified compatible_on_tested_inputs",
+      "false_rejection": "equivalent qrel classified incompatible",
+      "top10_candidate_recall": "macro fraction of strict-equivalent qrels present in frozen embedding Top-10"
+    },
+    "executed_candidate_count": 166,
+    "execution_eligibility_rate": 0.6916666666666667,
+    "execution_eligible_candidate_count": 166,
+    "execution_error_count": 0,
+    "failed_behavioral_case_count": 396,
+    "false_acceptance_count": 3,
+    "false_acceptance_pairs": [
+      {
+        "candidate_id": "exp02x:python:max_instead_of_min",
+        "query_id": "exp02x:q:minmax:max_values"
+      },
+      {
+        "candidate_id": "exp02x:python:min_instead_of_max",
+        "query_id": "exp02x:q:minmax:min_values"
+      },
+      {
+        "candidate_id": "exp02x:python:first_occurrence_index",
+        "query_id": "exp02x:q:search:first_index"
+      }
+    ],
+    "false_rejection_count": 0,
+    "false_rejection_pairs": [],
+    "hard_negative_detection_count": 47,
+    "hard_negative_detection_rate": 1.0,
+    "hard_negative_reliable_count": 47,
+    "incompatible_candidate_count": 115,
+    "incompatible_ground_truth_reliable_count": 118,
+    "insufficient_evidence_count": 74,
+    "query_count": 24,
+    "reliable_classified_candidate_count": 166,
+    "retrieved_candidate_count": 240,
+    "retrieved_candidates_per_query": 10,
+    "status_counts": {
+      "compatible_on_tested_inputs": 51,
+      "incompatible": 115,
+      "insufficient_evidence": 74
+    },
+    "top10_strict_candidate_recall": 1.0,
+    "true_acceptance_count": 48
+  },
+  "model_inference_executed": false,
+  "performance_benchmark_engine_implemented": false,
+  "phase": "Behavioral Compatibility Engine v1",
+  "security_policy": {
+    "comparison_policy": {
+      "bool_vs_int": "incompatible despite Python equality",
+      "compare_input_mutation": true,
+      "compare_observable_input_state": true,
+      "exception_message": "diagnostic only unless contract explicitly requests a substring",
+      "float_absolute_tolerance": 1e-12,
+      "float_relative_tolerance": 1e-09,
+      "infinity": "equal only for the same sign",
+      "minimum_in_domain_cases": 1,
+      "nan": "equal only when both are NaN",
+      "type_compatibility": "exact"
+    },
+    "default_deny": true,
+    "execution_policy": {
+      "allow_untrusted_code": false,
+      "default_deny": true,
+      "require_verified_local_fixture": true,
+      "timeout_seconds": 2.0,
+      "worker_is_os_sandbox": false
+    },
+    "fixed_fixture_loading": "The worker compiles only the exact SHA-pinned local functions.py after AST checks with restricted builtins. No caller-controlled source/path reaches compilation.",
+    "limitations": [
+      "A process boundary and timeout are not an OS/container sandbox.",
+      "Filesystem, network, child-process and CPU/RAM restrictions are not implemented.",
+      "Therefore personal, adaptive and external repository code remains blocked."
+    ],
+    "pickle_or_eval_for_inputs": false,
+    "production_fixture_count": 120,
+    "registry_entry_count": 136,
+    "sandbox_claim": false,
+    "source_or_module_path_from_json": false,
+    "timeout_seconds_per_case_pair": 2.0,
+    "trusted_sources": [
+      "one fixed expanded-v1 local fixture artifact",
+      "code-defined unit fixtures"
+    ],
+    "untrusted_execution": false,
+    "worker": "CodeMatch-owned short-lived Python process with JSON stdin/stdout"
+  },
+  "status": "passed"
+}

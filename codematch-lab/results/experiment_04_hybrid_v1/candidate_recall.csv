@@ -1,0 +1,9 @@
+﻿mode,k,query_count,macro_candidate_recall,queries_with_positive_rate
+general_relevance,5,24,0.4861111111111111,1.0
+general_relevance,10,24,0.7453703703703703,1.0
+general_relevance,20,24,0.8518518518518517,1.0
+general_relevance,50,24,0.9537037037037037,1.0
+strict_equivalence,5,24,0.9791666666666666,1.0
+strict_equivalence,10,24,1.0,1.0
+strict_equivalence,20,24,1.0,1.0
+strict_equivalence,50,24,1.0,1.0
