@@ -2,6 +2,23 @@
 
 Bu dosya tahminleri değil yapılan işi ve gerçek ölçümleri kaydeder.
 
+## 2026-12-11 — Experiment 06C: Multi-Language Dataset v3 (`expanded_v3`), Split-Isolated Mining & Pre-Fine-Tuning Baseline
+
+### Tamamlanan işler
+
+- Tree-sitter tabanlı çok dilli `LanguageAdapter` katmanı eklendi (`language_adapter.py`: Python, Java, C++; yetenek bayrakları, yerel kapsam alpha-normalizasyonu ve AST etiket çoklu kümesi).
+- Sabit commit SHA ve SPDX lisans doğrulamalı kaynak indirme modülü eklendi (`multilang_acquire.py`): `THUDM/humaneval-x` (`Apache-2.0`, `62c78627...`) ve `codeparrot/xlcost-text-to-code` (`CC-BY-SA-4.0`, `60c5c133...`) yerel `.runtime_cache/external_sources/` altına indirildi.
+- `expanded_v1`, `expanded_v2` ve tüm eski artifact'ler değiştirilmeden `datasets/experiment_06c/expanded_v3/` üretildi (`dataset_v3_builder.py`, `dataset_v3_integrity.py`): **4.530 fonksiyon** (1.859 Python, 1.335 Java, 1.336 C++), **879 işlev ailesi** (762'si 3-dilli), 2.367 query, 9.946 qrel, 5 karantina kaydı.
+- Tüm 3.930 harici fonksiyon için default-deny yürütme engeli (`blocked_unreviewed_external`, `can_run_behavioral_worker=False`) korundu; lisans katmanları (`permissive_external`, `copyleft_sharealike_external`, `internal_research`) her kayıtta ayrıştırıldı.
+- 6 exact, 16 alpha-AST ve 203 cross-family near-clone (554 çift) kümesi Union-Find connected-component splitter ile tek split'lerde toplandı: `train=3.165` (%69,87 / 613 aile), `dev=682` (%15,06 / 134 aile), `test=683` (%15,08 / 132 aile); 7-yönlü sızıntı denetimi = **0 ihlal**.
+- Donmuş CodeT5+ 110M (`d9f3a534...`) ile `train` ve `dev` üzerinde split-izole hard-negative mining (yakın-klon dışlamalı, 06B behavioral karşı örnekleri birleştirmeli) ve sıfır-şişirmeli contrastive triplet export tamamlandı (`experiment06c_pipeline.py`): **`train=4.942 triplet`** (4.450 cross-language, 492 within-language; 125 behavioral karşı örnekli, 13 biçimsel pozitif), **`dev=1.111 triplet`** (1.010 cross-language, 101 within-language); `test` split mining/export'ta hiç kullanılmadı.
+- Kilitli `test` split (357 sorgu) üzerinde donmuş CodeT5+ 110M salt-okunur baseline değerlendirmesi yapıldı (Orijinal vs Fonksiyon Adı Maskeli): Genel `MRR@10 = 0,9624 → 0,7600`, `NDCG@10 = 0,9041 → 0,5415`, `Recall@5 = 0,8348 → 0,4471`; `HumanEval-X` `MRR@10 = 0,9290 → 0,4841`, `Recall@5 = 0,9571 → 0,4286`.
+- Eğitim hazırlığı kapısı: **`fine_tuning_ready=true`** (Google Colab T4 GPU LoRA eğitimi için `colab_training_manifest.json` hazır; fine-tuning henüz yapılmadı).
+- Regresyon ve bütünlük: `pytest -q` **107 passed in 40.60s** (100 eski + 7 yeni 06C testi); önceden dondurulan **137/137** artifact SHA-256 doğrulandı (**0 değişen, 0 eksik**).
+
+Ayrıntılı rapor: `docs/EXPERIMENT_06C_MULTILANG_DATASET_V3_FINAL_REPORT.md`  
+Pipeline: `PYTHONPATH=src python -m codematch.experiment06c_pipeline`
+
 ## 2026-12-11 — Experiment 06B: Dataset v2 Expansion, Integrity, Behavioral Evidence & Contrastive Training Readiness
 
 ### Tamamlanan işler

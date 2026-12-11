@@ -1,0 +1,116 @@
+{
+  "artifact_sha256": {
+    "corpus.jsonl": "c1c21b51ff01f4d2b7f2f59213afc3c46c5ef29d92508b33b10e956a229b0c21",
+    "function_families.jsonl": "180ad0ccab3f7b1916907b8639d9ceeb11c7d4009f8e374f951c34d4bc3ef236",
+    "manifest.json": "5b787e6ea1dba84193e39613729d458a7ded345c256d0a1ee26586ae1e1947f5",
+    "qrels.jsonl": "9b02b9b200be6b18e3e8b283058cbd9309c8464745169a3060d9cc912113a7ff",
+    "quality_filter_report.json": "25a0ecac2a2ba38f75e6c08be478f6ae58c931a4f9f53275c4cd924ed25203fa",
+    "quarantine.jsonl": "5256b4b72f3ccca556c522c76190291031476f31e23d7a3ba4abf4803d148bac",
+    "queries.jsonl": "d895e195af62af6b2967df7c5799e9f042024679f6080b7a636c49413f1ec23d",
+    "source_manifest.jsonl": "40098357fe253ae8ffac85d988fba79ecf5f63e7839284392a6c4e2cfdc38480",
+    "split_manifest.json": "c7e3a3790b4e1927c38779a0297c40019ce2aca84d7b4ccfe766b0dac4ded832"
+  },
+  "counts": {
+    "families": 879,
+    "functions": 4530,
+    "multilingual_families": 762,
+    "qrels": 9946,
+    "quarantined_functions": 5,
+    "queries": 2367
+  },
+  "dataset_id": "codematch_experiment_06c_expanded_v3",
+  "dataset_revision": "expanded_v3",
+  "duplicate_and_near_clone_counts": {
+    "alpha_normalized_ast_duplicate_clusters": 16,
+    "cross_family_near_clone_clusters": 203,
+    "cross_family_near_clone_pairs": 554,
+    "exact_duplicate_clusters": 6
+  },
+  "execution_eligibility_counts": {
+    "blocked_quarantined": 5,
+    "blocked_unreviewed_external": 3930,
+    "eligible_verified_local_fixture": 595
+  },
+  "language_by_split": {
+    "dev": {
+      "cpp": 202,
+      "java": 195,
+      "python": 285
+    },
+    "test": {
+      "cpp": 199,
+      "java": 207,
+      "python": 277
+    },
+    "train": {
+      "cpp": 935,
+      "java": 933,
+      "python": 1297
+    }
+  },
+  "language_counts": {
+    "cpp": 1336,
+    "java": 1335,
+    "python": 1859
+  },
+  "leakage_audit_counts": {
+    "alpha_normalized_ast_leakage": 0,
+    "cross_family_near_clone_leakage": 0,
+    "duplicate_group_leakage": 0,
+    "evaluation_query_leakage": 0,
+    "exact_duplicate_leakage": 0,
+    "family_leakage": 0,
+    "triplet_split_leakage": 0
+  },
+  "license_counts": {
+    "Apache-2.0": 450,
+    "CC-BY-SA-4.0": 3480,
+    "LicenseRef-CodeMatch-Controlled-Synthetic": 480,
+    "LicenseRef-CodeMatch-Research-Fixture": 120
+  },
+  "license_tier_counts": {
+    "copyleft_sharealike_external": 3480,
+    "internal_research": 600,
+    "permissive_external": 450
+  },
+  "schema_version": "3.0",
+  "seed": 1506,
+  "source_by_split": {
+    "dev": {
+      "expanded_v2": 88,
+      "humaneval_x": 66,
+      "xlcost_program_level": 528
+    },
+    "test": {
+      "expanded_v2": 87,
+      "humaneval_x": 70,
+      "xlcost_program_level": 526
+    },
+    "train": {
+      "expanded_v2": 425,
+      "humaneval_x": 314,
+      "xlcost_program_level": 2426
+    }
+  },
+  "source_counts": {
+    "expanded_v2": 600,
+    "humaneval_x": 450,
+    "xlcost_program_level": 3480
+  },
+  "split_family_counts": {
+    "dev": 134,
+    "test": 132,
+    "train": 613
+  },
+  "split_function_counts": {
+    "dev": 682,
+    "test": 683,
+    "train": 3165
+  },
+  "supported_languages": [
+    "cpp",
+    "java",
+    "python"
+  ],
+  "zero_leakage": true
+}

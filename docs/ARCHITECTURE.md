@@ -292,3 +292,21 @@ Legacy expanded_v1 (read-only bridge) + Controlled Synthetic Catalogs (20 domain
 - `family_id` ve `semantic_task` açıkça ayrılmıştır; qrel kayıtları ile behavioral evidence ayrı dosyalardadır.
 - `FiniteDomainFormalVerifier` yalnızca sınırlı ve sonlu beyan edilmiş domain'lerde %100 tüketici gerçek worker doğrulaması yapar; `independently_reviewed_contract=False` bayrağını insan onayıyla karıştırmaz.
 - Karantinadaki 5 eski duplikasyon takma adı default-deny registry tarafından yürütmeden engellenir.
+
+## 12. Çok Dilli `LanguageAdapter` ve Dataset v3 (`expanded_v3`) Mimarisi (Experiment 06C)
+
+Experiment 06C ile CodeMatch tek dilden çok dilli (`Python + Java + C++`) ayrıştırma, normalizasyon ve eğitim hazırlığı mimarisine genişletilmiştir:
+
+```text
+Pinned Sources (expanded_v2 read-only + THUDM/humaneval-x [Apache-2.0] + codeparrot/xlcost [CC-BY-SA-4.0])
+  -> multilang_acquire.py (SHA-256 pinned cache in .runtime_cache/external_sources/)
+  -> language_adapter.py (Tree-sitter Python / Java / C++ extraction + local-scope alpha-AST digest)
+  -> dataset_v3_builder.py (detokenizer + strict quality filter + default-deny external policy)
+  -> dataset_v3_integrity.py (exact / alpha-AST / cross-family near-clone + stratified Union-Find split + 7-way audit)
+  -> datasets/experiment_06c/expanded_v3/ (4.530 functions, 879 families, 0 leakage)
+  -> experiment06c_pipeline.py (length-bucketed frozen CodeT5+ split-isolated mining + 06B evidence merge + locked test original & name-masked baseline)
+  -> results/experiment_06c_multilang_dataset_v3/ (contrastive_train/dev.jsonl + colab_training_manifest.json)
+```
+
+- Harici açık kaynak kodları (`blocked_unreviewed_external`) ve Java/C++ kayıtları (`can_run_behavioral_worker=False`) hiçbir koşulda yerel behavioral worker'da çalıştırılmaz.
+- Kilitli `test` split'i mining ve triplet export'tan tamamen izoledir; yalnızca salt-okunur eğitim öncesi/sonrası (orijinal ve fonksiyon adı maskeli) değerlendirmede kullanılır.

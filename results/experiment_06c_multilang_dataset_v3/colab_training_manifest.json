@@ -1,0 +1,27 @@
+{
+  "base_model_id": "Salesforce/codet5p-110m-embedding",
+  "base_model_revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+  "dataset_revision": "expanded_v3",
+  "dev_triplet_count": 1111,
+  "dev_triplets_path": "results/experiment_06c_multilang_dataset_v3/contrastive_dev.jsonl",
+  "dev_triplets_sha256": "1d1d1dedc49a68222e3d266fcbd568451a03a447df453b843d7e5fd011b965d0",
+  "experiment_id": "experiment_06c_multilang_dataset_v3",
+  "fine_tuning_ready": true,
+  "next_experiment_id": "experiment_07_codet5p_lora_multilang",
+  "recommended_colab_config": {
+    "batch_size": 16,
+    "epochs": 4,
+    "fp16": true,
+    "gpu": "T4 (15GB VRAM)",
+    "grad_accum": 2,
+    "learning_rate": 0.0002,
+    "loss": "MultipleNegativesRankingLoss / InfoNCE with explicit hard negatives",
+    "max_length": 384,
+    "method": "LoRA (r=16, lora_alpha=32, lora_dropout=0.05)",
+    "seed": 1506
+  },
+  "test_split_locked": true,
+  "train_triplet_count": 4942,
+  "train_triplets_path": "results/experiment_06c_multilang_dataset_v3/contrastive_train.jsonl",
+  "train_triplets_sha256": "7985d423b6b248eea558bf3cbc66441f1fcc111f0e6e5c5ed1eab50adc8a916e"
+}

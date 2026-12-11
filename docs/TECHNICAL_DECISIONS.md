@@ -170,3 +170,13 @@ Expanded-v1 aile manifesti ayrık olsa da 4 normalize AST kaynak çakışması t
 ### TD-027 — Split-izole donmuş CodeT5+ hard-negative mining — ACCEPTED (2026-12-11)
 
 **Karar:** Hard-negative mining sırasında donmuş CodeT5+ 110M ağırlıkları değiştirilmez; train mining yalnız train split'ini, dev mining yalnız dev split'ini indeksler; test split'i kesinlikle indekslenmez ve dışa aktarılmaz. Adaylar ancak Behavioral Engine v1.5 ortak-domain worker karşı örneği üretirse hard-negative kabul edilir.
+
+### TD-028 — Çok dilli `LanguageAdapter` yetenek ayrımı ve harici kod yürütme engeli — ACCEPTED (2026-12-11)
+
+**Karar:** `language_adapter.py` Python, Java ve C++ için Tree-sitter ayrıştırma ve yerel kapsam alpha-normalizasyonu sağlar; ancak `can_run_behavioral_worker` yalnızca doğrulanmış yerel Python fixture'ları için `True`, Java/C++ ve tüm harici açık kaynak kayıtları (`THUDM/humaneval-x`, `codeparrot/xlcost-text-to-code`) için `False` / `blocked_unreviewed_external` olarak kilitlenir.  
+**Gerekçe:** Harici kodları parse etmek ile yerel makinede çalıştırmak farklı güven seviyeleridir; lisans katmanları (`permissive_external`, `copyleft_sharealike_external`, `internal_research`) her kayıtta açıkça ayrılır.
+
+### TD-029 — Anti-cheating (fonksiyon adı maskeli) çok dilli değerlendirme protokolü — ACCEPTED (2026-12-11)
+
+**Karar:** Kilitli `expanded_v3` `test` split değerlendirmesi hem orijinal kaynak kodda hem de fonksiyon adının `func` olarak maskelendiği koşulda paralel raporlanır.  
+**Deney kanıtı (2026-12-11):** Donmuş CodeT5+ 110M orijinal isimlerle `NDCG@10=0,9041` (`HumanEval-X MRR@10=0,9290`) alırken, fonksiyon adları maskelendiğinde `NDCG@10=0,5415` (`HumanEval-X MRR@10=0,4841`) seviyesine düşmüştür. Bu iki ölçüm birlikte Experiment 07 LoRA eğitiminin gerçek algoritmik kazanımını doğrulayacaktır.

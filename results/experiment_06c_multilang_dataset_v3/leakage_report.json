@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "alpha_normalized_ast_leakage": 0,
+    "cross_family_near_clone_leakage": 0,
+    "duplicate_group_leakage": 0,
+    "evaluation_query_leakage": 0,
+    "exact_duplicate_leakage": 0,
+    "family_leakage": 0,
+    "triplet_split_leakage": 0
+  },
+  "details": {
+    "alpha_normalized_ast_leakage": [],
+    "cross_family_near_clone_leakage": [],
+    "duplicate_group_leakage": [],
+    "evaluation_query_leakage": [],
+    "exact_duplicate_leakage": [],
+    "family_leakage": [],
+    "triplet_split_leakage": []
+  },
+  "known_uncovered_similarity_types": [
+    "Cross-language semantic near-duplicates between independently phrased problem titles that do not share an identical normalized title or same-language AST structure.",
+    "Deep algorithmic rewrites across distinct families that differ structurally (Dice < 0.90) and have distinct family IDs."
+  ],
+  "total_leakage_count": 0,
+  "zero_leakage": true
+}

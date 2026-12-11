@@ -1,0 +1,361 @@
+{
+  "baseline_test_evaluation_frozen_codet5p": {
+    "by_query_language": {
+      "cpp": {
+        "evaluated_queries": 115,
+        "mrr_at_10": 0.9582,
+        "ndcg_at_10": 0.8975,
+        "recall_at_1": 0.2784,
+        "recall_at_10": 0.9244,
+        "recall_at_5": 0.8166
+      },
+      "java": {
+        "evaluated_queries": 115,
+        "mrr_at_10": 0.9739,
+        "ndcg_at_10": 0.8956,
+        "recall_at_1": 0.2864,
+        "recall_at_10": 0.8995,
+        "recall_at_5": 0.8202
+      },
+      "python": {
+        "evaluated_queries": 127,
+        "mrr_at_10": 0.9556,
+        "ndcg_at_10": 0.9177,
+        "recall_at_1": 0.2799,
+        "recall_at_10": 0.9418,
+        "recall_at_5": 0.8644
+      }
+    },
+    "by_source_dataset": {
+      "expanded_v2": {
+        "evaluated_queries": 17,
+        "mrr_at_10": 0.8824,
+        "ndcg_at_10": 0.8926,
+        "recall_at_1": 0.3725,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      },
+      "humaneval_x": {
+        "evaluated_queries": 70,
+        "mrr_at_10": 0.929,
+        "ndcg_at_10": 0.938,
+        "recall_at_1": 0.5,
+        "recall_at_10": 0.9929,
+        "recall_at_5": 0.9571
+      },
+      "xlcost_program_level": {
+        "evaluated_queries": 270,
+        "mrr_at_10": 0.976,
+        "ndcg_at_10": 0.896,
+        "recall_at_1": 0.2192,
+        "recall_at_10": 0.8995,
+        "recall_at_5": 0.7926
+      }
+    },
+    "cross_language": {
+      "evaluated_queries": 340,
+      "mrr_at_10": 0.9919,
+      "ndcg_at_10": 0.9424,
+      "recall_at_1": 0.3322,
+      "recall_at_10": 0.9442,
+      "recall_at_5": 0.9031
+    },
+    "function_name_masked": {
+      "by_query_language": {
+        "cpp": {
+          "evaluated_queries": 115,
+          "mrr_at_10": 0.7342,
+          "ndcg_at_10": 0.5218,
+          "recall_at_1": 0.1704,
+          "recall_at_10": 0.5217,
+          "recall_at_5": 0.4263
+        },
+        "java": {
+          "evaluated_queries": 115,
+          "mrr_at_10": 0.8382,
+          "ndcg_at_10": 0.5566,
+          "recall_at_1": 0.2155,
+          "recall_at_10": 0.529,
+          "recall_at_5": 0.4421
+        },
+        "python": {
+          "evaluated_queries": 127,
+          "mrr_at_10": 0.7124,
+          "ndcg_at_10": 0.5456,
+          "recall_at_1": 0.1769,
+          "recall_at_10": 0.5995,
+          "recall_at_5": 0.4703
+        }
+      },
+      "by_source_dataset": {
+        "expanded_v2": {
+          "evaluated_queries": 17,
+          "mrr_at_10": 0.698,
+          "ndcg_at_10": 0.7585,
+          "recall_at_1": 0.2255,
+          "recall_at_10": 1.0,
+          "recall_at_5": 0.9216
+        },
+        "humaneval_x": {
+          "evaluated_queries": 70,
+          "mrr_at_10": 0.4841,
+          "ndcg_at_10": 0.4421,
+          "recall_at_1": 0.2286,
+          "recall_at_10": 0.5357,
+          "recall_at_5": 0.4286
+        },
+        "xlcost_program_level": {
+          "evaluated_queries": 270,
+          "mrr_at_10": 0.8354,
+          "ndcg_at_10": 0.5536,
+          "recall_at_1": 0.1741,
+          "recall_at_10": 0.5276,
+          "recall_at_5": 0.422
+        }
+      },
+      "cross_language": {
+        "evaluated_queries": 340,
+        "mrr_at_10": 0.9307,
+        "ndcg_at_10": 0.7218,
+        "recall_at_1": 0.2962,
+        "recall_at_10": 0.7051,
+        "recall_at_5": 0.6306
+      },
+      "overall": {
+        "evaluated_queries": 357,
+        "mrr_at_10": 0.76,
+        "ndcg_at_10": 0.5415,
+        "recall_at_1": 0.1872,
+        "recall_at_10": 0.5517,
+        "recall_at_5": 0.4471
+      },
+      "within_language": {
+        "evaluated_queries": 236,
+        "mrr_at_10": 0.6127,
+        "ndcg_at_10": 0.6449,
+        "recall_at_1": 0.459,
+        "recall_at_10": 0.7733,
+        "recall_at_5": 0.7083
+      }
+    },
+    "overall": {
+      "evaluated_queries": 357,
+      "mrr_at_10": 0.9624,
+      "ndcg_at_10": 0.9041,
+      "recall_at_1": 0.2815,
+      "recall_at_10": 0.9226,
+      "recall_at_5": 0.8348
+    },
+    "within_language": {
+      "evaluated_queries": 236,
+      "mrr_at_10": 0.8791,
+      "ndcg_at_10": 0.8915,
+      "recall_at_1": 0.7429,
+      "recall_at_10": 0.9407,
+      "recall_at_5": 0.9322
+    }
+  },
+  "contrastive_export": {
+    "dev": {
+      "by_language_pair": {
+        "cpp<->cpp": 15,
+        "cpp<->java": 366,
+        "cpp<->python": 343,
+        "java<->java": 8,
+        "java<->python": 301,
+        "python<->python": 78
+      },
+      "by_license_tier": {
+        "copyleft_sharealike_external": 991,
+        "internal_research": 60,
+        "permissive_external": 60
+      },
+      "by_negative_evidence_type": {
+        "behavioral_worker_counterexample_verified": 24,
+        "codet5p_frozen_hard_negative_distinct_family": 1073,
+        "v2_declared_hard_negative_codet5p_ranked": 14
+      },
+      "by_pair_type": {
+        "cross_language": 1010,
+        "within_language": 101
+      },
+      "by_positive_evidence_type": {
+        "controlled_synthetic_contract_aligned": 60,
+        "external_benchmark_unit_tested_parallel": 60,
+        "external_parallel_problem_aligned": 991
+      },
+      "by_source_dataset": {
+        "expanded_v2": 60,
+        "humaneval_x": 60,
+        "xlcost_program_level": 991
+      },
+      "excluded_pair_count": 307,
+      "split": "dev",
+      "triplet_count": 1111,
+      "unique_anchors": 425,
+      "unique_families": 134,
+      "unique_hard_negatives": 246,
+      "unique_positives": 444
+    },
+    "train": {
+      "by_language_pair": {
+        "cpp<->cpp": 83,
+        "cpp<->java": 1833,
+        "cpp<->python": 1422,
+        "java<->java": 77,
+        "java<->python": 1195,
+        "python<->python": 332
+      },
+      "by_license_tier": {
+        "copyleft_sharealike_external": 4374,
+        "internal_research": 279,
+        "permissive_external": 289
+      },
+      "by_negative_evidence_type": {
+        "behavioral_worker_counterexample_verified": 125,
+        "codet5p_frozen_hard_negative_distinct_family": 4749,
+        "v2_declared_hard_negative_codet5p_ranked": 68
+      },
+      "by_pair_type": {
+        "cross_language": 4450,
+        "within_language": 492
+      },
+      "by_positive_evidence_type": {
+        "controlled_synthetic_contract_aligned": 266,
+        "external_benchmark_unit_tested_parallel": 289,
+        "external_parallel_problem_aligned": 4374,
+        "formal_exhaustive_domain_proof": 13
+      },
+      "by_source_dataset": {
+        "expanded_v2": 279,
+        "humaneval_x": 289,
+        "xlcost_program_level": 4374
+      },
+      "excluded_pair_count": 1917,
+      "split": "train",
+      "triplet_count": 4942,
+      "unique_anchors": 1884,
+      "unique_families": 613,
+      "unique_hard_negatives": 1152,
+      "unique_positives": 2063
+    }
+  },
+  "dataset": {
+    "execution_eligibility_counts": {
+      "blocked_quarantined": 5,
+      "blocked_unreviewed_external": 3930,
+      "eligible_verified_local_fixture": 595
+    },
+    "language_by_split": {
+      "dev": {
+        "cpp": 202,
+        "java": 195,
+        "python": 285
+      },
+      "test": {
+        "cpp": 199,
+        "java": 207,
+        "python": 277
+      },
+      "train": {
+        "cpp": 935,
+        "java": 933,
+        "python": 1297
+      }
+    },
+    "language_counts": {
+      "cpp": 1336,
+      "java": 1335,
+      "python": 1859
+    },
+    "license_counts": {
+      "Apache-2.0": 450,
+      "CC-BY-SA-4.0": 3480,
+      "LicenseRef-CodeMatch-Controlled-Synthetic": 480,
+      "LicenseRef-CodeMatch-Research-Fixture": 120
+    },
+    "license_tier_counts": {
+      "copyleft_sharealike_external": 3480,
+      "internal_research": 600,
+      "permissive_external": 450
+    },
+    "multilingual_families": 762,
+    "quarantined_functions": 5,
+    "source_by_split": {
+      "dev": {
+        "expanded_v2": 88,
+        "humaneval_x": 66,
+        "xlcost_program_level": 528
+      },
+      "test": {
+        "expanded_v2": 87,
+        "humaneval_x": 70,
+        "xlcost_program_level": 526
+      },
+      "train": {
+        "expanded_v2": 425,
+        "humaneval_x": 314,
+        "xlcost_program_level": 2426
+      }
+    },
+    "source_counts": {
+      "expanded_v2": 600,
+      "humaneval_x": 450,
+      "xlcost_program_level": 3480
+    },
+    "split_family_counts": {
+      "dev": 134,
+      "test": 132,
+      "train": 613
+    },
+    "split_function_counts": {
+      "dev": 682,
+      "test": 683,
+      "train": 3165
+    },
+    "total_families": 879,
+    "total_functions": 4530,
+    "total_qrels": 9946,
+    "total_queries": 2367
+  },
+  "dataset_revision": "expanded_v3",
+  "experiment_id": "experiment_06c_multilang_dataset_v3",
+  "fine_tuning_ready": true,
+  "hard_negative_mining": {
+    "dev": {
+      "anchor_count": 648,
+      "behavioral_verified_merged_count": 36,
+      "cache_hit": true,
+      "cross_lang_mined_count": 1296,
+      "same_lang_mined_count": 1296
+    },
+    "test_split_touched_during_mining": false,
+    "train": {
+      "anchor_count": 2999,
+      "behavioral_verified_merged_count": 192,
+      "cache_hit": true,
+      "cross_lang_mined_count": 5998,
+      "same_lang_mined_count": 5998
+    }
+  },
+  "integrity": {
+    "duplicate_and_near_clone_counts": {
+      "alpha_normalized_ast_duplicate_clusters": 16,
+      "cross_family_near_clone_clusters": 203,
+      "cross_family_near_clone_pairs": 554,
+      "exact_duplicate_clusters": 6
+    },
+    "leakage_counts": {
+      "alpha_normalized_ast_leakage": 0,
+      "cross_family_near_clone_leakage": 0,
+      "duplicate_group_leakage": 0,
+      "evaluation_query_leakage": 0,
+      "exact_duplicate_leakage": 0,
+      "family_leakage": 0,
+      "triplet_split_leakage": 0
+    },
+    "total_leakage_count": 0,
+    "zero_leakage": true
+  },
+  "seed": 1506
+}

@@ -340,3 +340,12 @@ SHA-pinned expanded-v1 fixture üzerinde contract-aware vaka üretimi, gerçek w
 - **Export ve hazırlık kapısı:** 26 train triplet (6 aile), 8 dev triplet (2 aile); test split tamamen dışlandı. `fine_tuning_ready=false` (bağımsız insan incelemesi ve çok-alanlı >=50 eğitim ailesi kapısı henüz karşılanmadı; fine-tuning yapılmadı).
 - **Tekrar çalıştırma:** `PYTHONPATH=src python -m codematch.experiment06b_pipeline`
 - **Ayrıntılı rapor:** `docs/EXPERIMENT_06B_DATASET_V2_FINAL_REPORT.md`
+
+## Experiment 06C — Multi-Language Dataset v3 (`expanded_v3`), Split-Isolated Mining & Pre-Fine-Tuning Baseline (2026-12-11)
+
+- **Hedef:** Python + Java + C++ çok dilli `LanguageAdapter` katmanını eklemek, gerçek açık lisanslı kaynakları (`THUDM/humaneval-x` Apache-2.0, `codeparrot/xlcost-text-to-code` CC-BY-SA-4.0) salt-okunur `expanded_v2` ile birleştirerek sıfır sızıntılı `expanded_v3` oluşturmak, split-izole donmuş CodeT5+ hard-negative mining ile Colab-hazır contrastive üçlüler üretmek ve kilitli `test` split üzerinde orijinal + fonksiyon adı maskeli başlangıç baseline'ını dondurmak.
+- **Gerçekleşen sonuç:** 4.530 fonksiyon (1.859 Python, 1.335 Java, 1.336 C++), 879 aile (762 çok dilli), 5 karantina, 3.930 harici kayıt `blocked_unreviewed_external`. Split: `train=3.165` (613 aile), `dev=682` (134 aile), `test=683` (132 aile); 7-yönlü sızıntı = **0**.
+- **Contrastive export:** 4.942 train triplet (4.450 cross-language, 492 within-language; 125 behavioral karşı örnekli, 13 biçimsel pozitif), 1.111 dev triplet; `fine_tuning_ready=true`.
+- **Kilitli test baseline (Donmuş CodeT5+ 110M, 357 sorgu):** Orijinal `MRR@10=0,9624 / NDCG@10=0,9041 / R@5=0,8348` → Fonksiyon adı maskeli `MRR@10=0,7600 / NDCG@10=0,5415 / R@5=0,4471` (`HumanEval-X`: `MRR@10 0,9290 → 0,4841`).
+- **Tekrar çalıştırma:** `PYTHONPATH=src python -m codematch.experiment06c_pipeline`
+- **Ayrıntılı rapor:** `docs/EXPERIMENT_06C_MULTILANG_DATASET_V3_FINAL_REPORT.md`

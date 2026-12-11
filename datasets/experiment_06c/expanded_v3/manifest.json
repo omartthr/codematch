@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "corpus.jsonl": "c1c21b51ff01f4d2b7f2f59213afc3c46c5ef29d92508b33b10e956a229b0c21",
+    "qrels.jsonl": "9b02b9b200be6b18e3e8b283058cbd9309c8464745169a3060d9cc912113a7ff",
+    "queries.jsonl": "d895e195af62af6b2967df7c5799e9f042024679f6080b7a636c49413f1ec23d"
+  },
+  "counts": {
+    "functions": 4530,
+    "qrels": 9946,
+    "queries": 2367
+  },
+  "dataset_id": "codematch_experiment_06c_expanded_v3",
+  "dataset_revision": "expanded_v3",
+  "languages": {
+    "cpp": 1336,
+    "java": 1335,
+    "python": 1859
+  },
+  "schema_version": "1.0",
+  "splits": {
+    "dev": 682,
+    "test": 683,
+    "train": 3165
+  }
+}

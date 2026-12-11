@@ -1,0 +1,102 @@
+{
+  "config": {
+    "max_chars": 4000,
+    "max_lines": 120,
+    "max_xlcost_families": 600,
+    "max_xlcost_variants_per_lang": 3,
+    "min_ast_nodes": 15,
+    "min_nonempty_lines": 3,
+    "near_clone_threshold": 0.9,
+    "require_parameters": true,
+    "require_return_statement": true
+  },
+  "duplicate_and_near_clone_counts": {
+    "alpha_normalized_ast_duplicate_clusters": 16,
+    "cross_family_near_clone_clusters": 203,
+    "cross_family_near_clone_pairs": 554,
+    "exact_duplicate_clusters": 6
+  },
+  "sources": {
+    "expanded_v2": {
+      "accepted_records": 600,
+      "families": 117,
+      "quarantined_records": 5,
+      "raw_records": 600
+    },
+    "humaneval_x": {
+      "accepted_records": 450,
+      "accepted_tasks": 162,
+      "by_language": {
+        "cpp": {
+          "accepted_final": 161,
+          "accepted_pre_alignment": 161,
+          "raw": 164,
+          "rejected_syntax_error": 3
+        },
+        "java": {
+          "accepted_final": 162,
+          "accepted_pre_alignment": 164,
+          "raw": 164
+        },
+        "python": {
+          "accepted_final": 127,
+          "accepted_pre_alignment": 127,
+          "raw": 164,
+          "rejected_syntax_error": 1,
+          "rejected_too_small": 36
+        }
+      },
+      "commit_sha": "62c78627f3072a1454fa0cb0184737cafe5e4198",
+      "dropped_single_lang_tasks": 2,
+      "license_spdx": "Apache-2.0",
+      "repo_url": "https://huggingface.co/datasets/THUDM/humaneval-x",
+      "source_id": "humaneval_x"
+    },
+    "xlcost_program_level": {
+      "accepted_records": 3480,
+      "aligned_3lang_available": 3497,
+      "by_language": {
+        "cpp": {
+          "accepted_final": 1175,
+          "accepted_pre_selection": 4911,
+          "raw": 11198,
+          "rejected_no_parameters": 15,
+          "rejected_no_return_statement": 1845,
+          "rejected_not_single_fn": 3117,
+          "rejected_short_title": 159,
+          "rejected_syntax_error": 1126,
+          "rejected_within_family_duplicate": 25
+        },
+        "java": {
+          "accepted_final": 1173,
+          "accepted_pre_selection": 4857,
+          "raw": 11028,
+          "rejected_no_parameters": 28,
+          "rejected_no_return_statement": 1776,
+          "rejected_not_single_fn": 3188,
+          "rejected_short_title": 156,
+          "rejected_syntax_error": 998,
+          "rejected_within_family_duplicate": 25
+        },
+        "python": {
+          "accepted_final": 1132,
+          "accepted_pre_selection": 4724,
+          "raw": 10622,
+          "rejected_no_parameters": 17,
+          "rejected_no_return_statement": 1817,
+          "rejected_not_single_fn": 3034,
+          "rejected_short_title": 151,
+          "rejected_syntax_error": 499,
+          "rejected_too_small": 349,
+          "rejected_within_family_duplicate": 31
+        }
+      },
+      "commit_sha": "60c5c133f043a5cffe162f9de1c62b9d88f309cf",
+      "license_spdx": "CC-BY-SA-4.0",
+      "repo_url": "https://huggingface.co/datasets/codeparrot/xlcost-text-to-code",
+      "selected_families": 600,
+      "selected_multi_variant_families": 563,
+      "source_id": "xlcost_program_level"
+    }
+  }
+}

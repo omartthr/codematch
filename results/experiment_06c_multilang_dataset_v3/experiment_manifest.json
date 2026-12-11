@@ -1,0 +1,20 @@
+{
+  "artifact_sha256": {
+    "baseline_test_evaluation.json": "6da6067fd64a62c1a63f15863d51c1729551ae3557738294edb6d5610a44c4c8",
+    "colab_training_manifest.json": "70721cc96abe3b8718c0b6dae4e1b97cbbebf4d747f2be608a46b5223b71d1b6",
+    "contrastive_dev.jsonl": "1d1d1dedc49a68222e3d266fcbd568451a03a447df453b843d7e5fd011b965d0",
+    "contrastive_train.jsonl": "7985d423b6b248eea558bf3cbc66441f1fcc111f0e6e5c5ed1eab50adc8a916e",
+    "dataset_manifest.json": "6ac1dfe629995a2afeb34b73d23a66749ab73d5ea5bfb5d67d285f85953ebdb9",
+    "duplicate_clusters.jsonl": "d68bbe0578b9fd804be3fbd05541d2b69c4ad1652a3eb2d6a5be0618c6b14ab8",
+    "excluded_pairs.jsonl": "b313e38bde870d1c6e34a20e484733dce76c20db1fb6c41156666dc1ba669eab",
+    "leakage_report.json": "0115211a061aa111beaf5b43078bdf8de9eac7da717014392bc1988503346358",
+    "metrics.json": "82ebde9c9c5aae910553f472a086babd76d1ffbb671179c35b6f74cf65646187",
+    "pipeline_run.json": "bd75132c8110d7499924fc6e0162a319e2f5f4b5b8eeb277838155a088581879",
+    "quality_filter_report.json": "25a0ecac2a2ba38f75e6c08be478f6ae58c931a4f9f53275c4cd924ed25203fa"
+  },
+  "dataset_id": "codematch_experiment_06c_expanded_v3",
+  "dataset_revision": "expanded_v3",
+  "experiment_id": "experiment_06c_multilang_dataset_v3",
+  "fine_tuning_ready": true,
+  "seed": 1506
+}

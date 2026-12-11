@@ -97,4 +97,5 @@
 |---|---|---|---|
 | REV-001 | 227 sınırsız-domain çiftinin bağımsız insan sözleşme incelemesi | TODO | Harici insan hakemleri kaynak hash bağlamalı `reviewer_type=independent_human` imzası üretir |
 | EXT-001 | Gerçek açık kaynak (SPDX + commit-pinned) holdout alımı | TODO | Lisans/provenance doğrulamalı harici fonksiyonlar toplanır; yürütme için ayrı OS sandbox beklenir |
-| ML-002 | CodeT5+ contrastive fine-tuning (Experiment 07) | BLOCKED | `REV-001` sonrası `fine_tuning_ready=true` kapısı geçilince yalnız train/dev üzerinde başlatılır; test split kapalı kalır |
+| ML-002 | CodeT5+ contrastive fine-tuning (Experiment 07) | READY | Experiment 06C (`expanded_v3`: 4.942 train / 1.111 dev çok dilli triplet, 0 sızıntı, `fine_tuning_ready=true`) tamamlandı; Google Colab T4 GPU LoRA eğitimi başlatılabilir, test split kapalı kalır |
+| DAT-007 | Multi-language `LanguageAdapter` (Python/Java/C++) + `expanded_v3` Dataset & Baseline (Experiment 06C) | DONE | 4.530 fonksiyon (1.859 Py, 1.335 Java, 1.336 C++), 879 aile, 0 sızıntı, 4.942 train / 1.111 dev triplet, kilitli orijinal+maskeli baseline, 107/107 test; rapor: `docs/EXPERIMENT_06C_MULTILANG_DATASET_V3_FINAL_REPORT.md` |

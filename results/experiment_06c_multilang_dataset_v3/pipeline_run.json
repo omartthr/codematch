@@ -1,0 +1,70 @@
+{
+  "environment": {
+    "packages": {
+      "huggingface-hub": "0.36.2",
+      "numpy": "2.4.6",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6",
+      "tree-sitter": "0.25.2",
+      "tree-sitter-cpp": "0.23.4",
+      "tree-sitter-java": "0.23.5",
+      "tree-sitter-python": "0.25.0"
+    },
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.11.9"
+  },
+  "model": {
+    "dimension": 256,
+    "model_id": "Salesforce/codet5p-110m-embedding",
+    "override": false,
+    "revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+    "smoke_test": {
+      "add_subtract_cosine": 0.7921876907348633,
+      "batch_norms": [
+        1.0,
+        1.0
+      ],
+      "batch_run_stats": {
+        "batch_count": 1,
+        "batch_inference_seconds": [
+          0.43107620000228053
+        ],
+        "batch_size": 16,
+        "inference_seconds": 0.4377572000012151,
+        "input_count": 2,
+        "max_length": 360,
+        "token_count_max": 16,
+        "token_count_mean": 16.0,
+        "token_count_min": 16,
+        "truncated_count": 0
+      },
+      "batch_shape": [
+        2,
+        256
+      ],
+      "batch_single_tolerance": 1e-05,
+      "dimension": 256,
+      "fake_adapter_used": false,
+      "finite": true,
+      "max_batch_single_absolute_delta": 6.705522537231445e-08,
+      "model_load_seconds": 0.44511639999836916,
+      "passed": true,
+      "real_model": true,
+      "single_norms": [
+        1.0,
+        1.0
+      ],
+      "single_shape": [
+        2,
+        256
+      ]
+    }
+  },
+  "stage_durations_seconds": {
+    "baseline_test_evaluation": 128.33,
+    "build_dataset_v3": 33.85,
+    "hard_negative_mining_train_dev": 4.72
+  },
+  "status": "completed",
+  "total_duration_seconds": 178.93
+}
