@@ -1,0 +1,2322 @@
+{
+  "component_count": 93,
+  "components": [
+    {
+      "component_id": "cc:08da57e7ec04",
+      "families": [
+        "date.is_weekend_weekday"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:is_weekend_ge",
+        "exp06b:python:is_weekend_set",
+        "exp06b:python:is_weekend_sun_zero",
+        "exp06b:python:is_weekend_table",
+        "exp06b:python:is_workday_lt"
+      ],
+      "has_finite_domain": true,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:1996aff56142",
+      "families": [
+        "util.rle_decode_pairs"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:rle_decode_for",
+        "exp06b:python:rle_decode_gen",
+        "exp06b:python:rle_decode_once",
+        "exp06b:python:rle_decode_while",
+        "exp06b:python:rle_decoded_length"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:208c3c04774d",
+      "families": [
+        "set.is_subset_list",
+        "string.is_anagram_exact"
+      ],
+      "family_count": 2,
+      "function_count": 11,
+      "function_ids": [
+        "exp06b:python:has_any_overlap_list",
+        "exp06b:python:is_anagram_balance",
+        "exp06b:python:is_anagram_lower",
+        "exp06b:python:is_anagram_sorted",
+        "exp06b:python:is_anagram_two_dicts",
+        "exp06b:python:is_proper_subset_list",
+        "exp06b:python:is_subset_all",
+        "exp06b:python:is_subset_diff",
+        "exp06b:python:is_subset_for",
+        "exp06b:python:is_subset_method",
+        "exp06b:python:same_unique_chars"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:2ff5cd84bc2b",
+      "families": [
+        "conditionals.closed_range"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:clamp_to_range",
+        "exp06b:python:in_closed_range_branch",
+        "exp06b:python:in_closed_range_chain",
+        "exp06b:python:in_closed_range_not_outside",
+        "exp06b:python:in_open_range"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:3a5686ad27f2",
+      "families": [
+        "numeric.dot_product"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:dot_product_abs_terms",
+        "exp06b:python:dot_product_for",
+        "exp06b:python:dot_product_map",
+        "exp06b:python:dot_product_while",
+        "exp06b:python:dot_product_wrong_op",
+        "exp06b:python:dot_product_zip"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:433d46b16988",
+      "families": [
+        "text.snake_to_camel"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:snake_to_camel_enum",
+        "exp06b:python:snake_to_camel_scan",
+        "exp06b:python:snake_to_camel_split",
+        "exp06b:python:snake_to_pascal",
+        "exp06b:python:strip_underscores_only"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:671ce50aef3f",
+      "families": [
+        "util.sign_integer"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:abs_int_value",
+        "exp06b:python:sign_int_abs_div",
+        "exp06b:python:sign_int_bool_diff",
+        "exp06b:python:sign_int_branches",
+        "exp06b:python:sign_zero_as_pos"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:6f2b6bd1654a",
+      "families": [
+        "search.count_occurrences",
+        "search.first_index",
+        "search.lower_bound_index"
+      ],
+      "family_count": 3,
+      "function_count": 16,
+      "function_ids": [
+        "exp06b:python:any_occurrence",
+        "exp06b:python:contains_target",
+        "exp06b:python:count_occurrences_builtin",
+        "exp06b:python:count_occurrences_for",
+        "exp06b:python:count_occurrences_sum",
+        "exp06b:python:find_first_index_for",
+        "exp06b:python:find_first_index_next",
+        "exp06b:python:find_first_index_while",
+        "exp06b:python:find_last_index",
+        "exp06b:python:first_occurrence_index",
+        "exp06b:python:lower_bound_bisect",
+        "exp06b:python:lower_bound_count",
+        "exp06b:python:lower_bound_linear",
+        "exp06b:python:lower_bound_minus_one",
+        "exp06b:python:lower_bound_recursive",
+        "exp06b:python:upper_bound_bisect"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:913aa7809954",
+      "families": [
+        "util.chunk_list_fixed"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:chunk_list_for",
+        "exp06b:python:chunk_list_full_only",
+        "exp06b:python:chunk_list_slice",
+        "exp06b:python:chunk_list_while",
+        "exp06b:python:sliding_windows_stride_one"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:aca463cc1650",
+      "families": [
+        "enc.int_to_binary_str"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:int_to_bin_builtin",
+        "exp06b:python:int_to_bin_lsb",
+        "exp06b:python:int_to_bin_prefixed",
+        "exp06b:python:int_to_bin_rec",
+        "exp06b:python:int_to_bin_while"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:c608898f8ec8",
+      "families": [
+        "clean.fill_none_with_default"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:fill_falsy_or",
+        "exp06b:python:fill_none_comp",
+        "exp06b:python:fill_none_for",
+        "exp06b:python:fill_none_inplace",
+        "exp06b:python:fill_none_map"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:d1778babd205",
+      "families": [
+        "string.count_vowels_ascii"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:count_unique_vowels",
+        "exp06b:python:count_vowels_filter",
+        "exp06b:python:count_vowels_for",
+        "exp06b:python:count_vowels_lowercase_only",
+        "exp06b:python:count_vowels_sum",
+        "exp06b:python:count_vowels_while"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:d5b6faa4c417",
+      "families": [
+        "comb.small_catalan_0_to_10"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:catalan_binomial",
+        "exp06b:python:catalan_dp",
+        "exp06b:python:catalan_recurrence",
+        "exp06b:python:catalan_shifted_plus_one",
+        "exp06b:python:central_binomial_0_10"
+      ],
+      "has_finite_domain": true,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:effdb44d56a4",
+      "families": [
+        "set.jaccard_similarity_lists"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:dice_set_ops",
+        "exp06b:python:jaccard_dict_keys",
+        "exp06b:python:jaccard_empty_zero",
+        "exp06b:python:jaccard_loop_count",
+        "exp06b:python:jaccard_set_ops"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:ff3cf3da5206",
+      "families": [
+        "tree.tree_height"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:tree_height_bfs",
+        "exp06b:python:tree_height_edges",
+        "exp06b:python:tree_height_rec",
+        "exp06b:python:tree_height_stack",
+        "exp06b:python:tree_min_depth_rec"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:0ced69f96699",
+      "families": [
+        "matrix.scalar_multiply"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:scalar_add_comp",
+        "exp06b:python:scalar_mul_comp",
+        "exp06b:python:scalar_mul_for",
+        "exp06b:python:scalar_mul_inplace",
+        "exp06b:python:scalar_mul_map"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:1c5f4bc9e31a",
+      "families": [
+        "list.remove_all_occurrences",
+        "search.find_all_indices"
+      ],
+      "family_count": 2,
+      "function_count": 12,
+      "function_ids": [
+        "exp06b:python:find_all_indices_comp",
+        "exp06b:python:find_all_indices_descending",
+        "exp06b:python:find_all_indices_filter",
+        "exp06b:python:find_all_indices_for",
+        "exp06b:python:find_all_indices_while",
+        "exp06b:python:find_nonmatching_indices",
+        "exp06b:python:remove_all_comp",
+        "exp06b:python:remove_all_filter",
+        "exp06b:python:remove_all_for",
+        "exp06b:python:remove_all_inplace",
+        "exp06b:python:remove_all_while",
+        "exp06b:python:remove_first_only"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:249091b76055",
+      "families": [
+        "util.safe_nested_dict_get"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:nested_get_falsy_bug",
+        "exp06b:python:nested_get_first_key",
+        "exp06b:python:nested_get_for",
+        "exp06b:python:nested_get_rec",
+        "exp06b:python:nested_get_while"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:32f56bb9ec3d",
+      "families": [
+        "graph.out_degree_map"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:graph_total_edges",
+        "exp06b:python:out_degree_comp",
+        "exp06b:python:out_degree_for",
+        "exp06b:python:out_degree_unique_neighbors",
+        "exp06b:python:out_degree_zip"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:3f636260740e",
+      "families": [
+        "string.normalize_whitespace",
+        "string.palindrome_exact",
+        "text.camel_to_snake"
+      ],
+      "family_count": 3,
+      "function_count": 15,
+      "function_ids": [
+        "exp06b:python:camel_to_kebab",
+        "exp06b:python:camel_to_lower_only",
+        "exp06b:python:camel_to_snake_for",
+        "exp06b:python:camel_to_snake_gen",
+        "exp06b:python:camel_to_snake_while",
+        "exp06b:python:normalize_whitespace_scan",
+        "exp06b:python:normalize_whitespace_split",
+        "exp06b:python:normalize_whitespace_tokens",
+        "exp06b:python:palindrome_all_pairs",
+        "exp06b:python:palindrome_casefold",
+        "exp06b:python:palindrome_reverse",
+        "exp06b:python:palindrome_two_pointer",
+        "exp06b:python:reverse_text",
+        "exp06b:python:reversed_text_value",
+        "exp06b:python:trim_whitespace_only"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:4555d00705c7",
+      "families": [
+        "validation.simple_email"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:email_has_at",
+        "exp06b:python:normalize_email",
+        "exp06b:python:valid_email_indices",
+        "exp06b:python:valid_email_partition",
+        "exp06b:python:valid_email_split"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:6b61fa7e6ae0",
+      "families": [
+        "enc.binary_str_to_int"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:bin_str_builtin",
+        "exp06b:python:bin_str_horner",
+        "exp06b:python:bin_str_lsb_first",
+        "exp06b:python:bin_str_popcount",
+        "exp06b:python:bin_str_powers"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:73aec76e8561",
+      "families": [
+        "list.interleave_equal_lists"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:interleave_comp",
+        "exp06b:python:interleave_index",
+        "exp06b:python:interleave_right_first",
+        "exp06b:python:interleave_while",
+        "exp06b:python:interleave_zip",
+        "exp06b:python:pair_lists_as_lists"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:9203453a1e88",
+      "families": [
+        "matrix.is_symmetric_square"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:is_constant_diagonal",
+        "exp06b:python:is_row_palindrome_matrix",
+        "exp06b:python:is_symmetric_all",
+        "exp06b:python:is_symmetric_transpose",
+        "exp06b:python:is_symmetric_triangle"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:b49a48ae9ee5",
+      "families": [
+        "stats.mode_smallest_tie"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:max_frequency_only",
+        "exp06b:python:mode_largest_tie",
+        "exp06b:python:mode_smallest_dict",
+        "exp06b:python:mode_smallest_set",
+        "exp06b:python:mode_smallest_sorted_runs"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:c6ede1e53b65",
+      "families": [
+        "sorting.merge_sorted_lists"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:merge_sorted_builtin",
+        "exp06b:python:merge_sorted_in_place",
+        "exp06b:python:merge_sorted_recursive",
+        "exp06b:python:merge_sorted_two_pointer",
+        "exp06b:python:merge_sorted_unique"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:da791f71633b",
+      "families": [
+        "stats.population_variance"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:mean_abs_deviation",
+        "exp06b:python:pop_variance_for",
+        "exp06b:python:pop_variance_moments",
+        "exp06b:python:pop_variance_two_pass",
+        "exp06b:python:sample_variance"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:e757855ebae4",
+      "families": [
+        "parsing.hex_digit_value"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:hex_digit_builtin",
+        "exp06b:python:hex_digit_index",
+        "exp06b:python:hex_digit_letter_offset_bug",
+        "exp06b:python:hex_digit_lower_only",
+        "exp06b:python:hex_digit_ord",
+        "exp06b:python:hex_digit_table"
+      ],
+      "has_finite_domain": true,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:e9b1d5ee4da8",
+      "families": [
+        "date.days_in_month"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:days_in_month_alt_bug",
+        "exp06b:python:days_in_month_formula",
+        "exp06b:python:days_in_month_ignore_leap",
+        "exp06b:python:days_in_month_sets",
+        "exp06b:python:days_in_month_tuple"
+      ],
+      "has_finite_domain": true,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:0159dc7a14b5",
+      "families": [
+        "text.title_case_ascii_words"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:sentence_case_split",
+        "exp06b:python:title_words_for",
+        "exp06b:python:title_words_scan",
+        "exp06b:python:title_words_split",
+        "exp06b:python:upper_words_split"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:03ce8ff3eb13",
+      "families": [
+        "clean.strip_and_drop_blank_strings"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:clean_strings_comp",
+        "exp06b:python:clean_strings_for",
+        "exp06b:python:clean_strings_map_filter",
+        "exp06b:python:drop_blank_untrimmed",
+        "exp06b:python:strip_keep_empty"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:0a7cd4557f79",
+      "families": [
+        "text.strip_ascii_punctuation"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:punct_to_space",
+        "exp06b:python:strip_edge_punct",
+        "exp06b:python:strip_punct_for",
+        "exp06b:python:strip_punct_gen",
+        "exp06b:python:strip_punct_replace"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:0a897b08cb64",
+      "families": [
+        "enc.caesar_shift_lower"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:caesar_both_cases",
+        "exp06b:python:caesar_lower_backward",
+        "exp06b:python:caesar_lower_ord",
+        "exp06b:python:caesar_lower_table",
+        "exp06b:python:caesar_lower_while"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:0e4a92775147",
+      "families": [
+        "conditionals.leap_year"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:days_in_year",
+        "exp06b:python:leap_year_boolean",
+        "exp06b:python:leap_year_branches",
+        "exp06b:python:leap_year_divisible_by_four",
+        "exp06b:python:leap_year_nested"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:0fb142f4321b",
+      "families": [
+        "seq.alternating_sign_sum"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:alt_sum_enum",
+        "exp06b:python:alt_sum_neg_start",
+        "exp06b:python:alt_sum_sign_var",
+        "exp06b:python:alt_sum_slices",
+        "exp06b:python:sum_even_indices_only"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:117517dfea5f",
+      "families": [
+        "list.split_at_value"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:split_at_first_sep",
+        "exp06b:python:split_at_value_for",
+        "exp06b:python:split_at_value_nonempty",
+        "exp06b:python:split_at_value_slice",
+        "exp06b:python:split_at_value_while"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:176cf9704ce9",
+      "families": [
+        "list.rotate_right"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:rotate_left_slice",
+        "exp06b:python:rotate_right_inplace",
+        "exp06b:python:rotate_right_modulo",
+        "exp06b:python:rotate_right_reversals",
+        "exp06b:python:rotate_right_slice"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:18fffa20366c",
+      "families": [
+        "tree.preorder_values"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:inorder_rec_concat",
+        "exp06b:python:postorder_rec_concat",
+        "exp06b:python:preorder_rec_acc",
+        "exp06b:python:preorder_rec_concat",
+        "exp06b:python:preorder_stack"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:2732c7167749",
+      "families": [
+        "string.compress_adjacent_duplicates"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:cancel_adjacent_pairs",
+        "exp06b:python:dedup_adjacent_comp",
+        "exp06b:python:dedup_adjacent_for",
+        "exp06b:python:dedup_adjacent_while",
+        "exp06b:python:dedup_global_chars"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:27b96a29311e",
+      "families": [
+        "seq.moving_window_sums"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:chunk_sums_stride",
+        "exp06b:python:window_averages_slice",
+        "exp06b:python:window_sums_prefix",
+        "exp06b:python:window_sums_slice",
+        "exp06b:python:window_sums_sliding"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:27c180f828ac",
+      "families": [
+        "algorithms.fibonacci"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:fibonacci_for",
+        "exp06b:python:fibonacci_one_indexed",
+        "exp06b:python:fibonacci_recursive",
+        "exp06b:python:fibonacci_sequence",
+        "exp06b:python:fibonacci_while"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:27fe0515fa96",
+      "families": [
+        "text.slugify_ascii_basic"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:slugify_scan",
+        "exp06b:python:slugify_spaces_only",
+        "exp06b:python:slugify_split",
+        "exp06b:python:slugify_tokens",
+        "exp06b:python:slugify_underscore"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:2902f5556ed0",
+      "families": [
+        "minmax.max_values",
+        "minmax.min_values"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:max_instead_of_min",
+        "exp06b:python:max_values_builtin",
+        "exp06b:python:max_values_for",
+        "exp06b:python:max_values_or_none",
+        "exp06b:python:max_values_sorted",
+        "exp06b:python:min_instead_of_max",
+        "exp06b:python:min_values_builtin",
+        "exp06b:python:min_values_for",
+        "exp06b:python:min_values_or_zero",
+        "exp06b:python:min_values_sorted"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:294e00c454ba",
+      "families": [
+        "dict.invert_unique_mapping"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:invert_overwrite",
+        "exp06b:python:invert_to_lists",
+        "exp06b:python:invert_unique_comp",
+        "exp06b:python:invert_unique_for",
+        "exp06b:python:invert_unique_zip"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:33f418638a42",
+      "families": [
+        "date.hms_to_seconds"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:hms_to_sec_formula",
+        "exp06b:python:hms_to_sec_horner",
+        "exp06b:python:hms_to_sec_weights",
+        "exp06b:python:hms_to_total_minutes",
+        "exp06b:python:hms_wrong_factor"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:357e05d2f3db",
+      "families": [
+        "enc.run_length_encode_str"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:global_counts_pairs",
+        "exp06b:python:rle_count_first",
+        "exp06b:python:rle_encode_for",
+        "exp06b:python:rle_encode_tail",
+        "exp06b:python:rle_encode_while"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:3da194e9b0ea",
+      "families": [
+        "graph.has_cycle_directed"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:has_cycle_dfs_colors",
+        "exp06b:python:has_cycle_kahn",
+        "exp06b:python:has_cycle_sink_prune",
+        "exp06b:python:has_revisited_node_bug",
+        "exp06b:python:has_self_loop"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:3f353f44ca3e",
+      "families": [
+        "matrix.transpose_rect"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:reverse_matrix_rows",
+        "exp06b:python:rotate_90_clockwise",
+        "exp06b:python:transpose_comp",
+        "exp06b:python:transpose_for",
+        "exp06b:python:transpose_zip"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:46a88df26a1b",
+      "families": [
+        "agg.max_subarray_sum"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:max_subarray_bruteforce",
+        "exp06b:python:max_subarray_kadane",
+        "exp06b:python:max_subarray_nonneg",
+        "exp06b:python:max_subarray_prefix",
+        "exp06b:python:max_subsequence_sum"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:4f3fe3a93652",
+      "families": [
+        "stats.median_numeric"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:lower_median_float",
+        "exp06b:python:median_insertion",
+        "exp06b:python:median_sorted_index",
+        "exp06b:python:median_symmetric",
+        "exp06b:python:upper_median_float"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:58e31f43cd91",
+      "families": [
+        "set.difference_preserve_order"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:diff_keep_duplicates",
+        "exp06b:python:diff_preserve_dict",
+        "exp06b:python:diff_preserve_linear",
+        "exp06b:python:diff_preserve_seen",
+        "exp06b:python:diff_reversed_order"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:5a7eb67ee3e6",
+      "families": [
+        "tree.leaf_count",
+        "tree.node_count",
+        "tree.value_sum"
+      ],
+      "family_count": 3,
+      "function_count": 15,
+      "function_ids": [
+        "exp06b:python:internal_node_count_rec",
+        "exp06b:python:leaf_count_bfs",
+        "exp06b:python:leaf_count_or_bug",
+        "exp06b:python:leaf_count_rec",
+        "exp06b:python:leaf_count_stack",
+        "exp06b:python:tree_count_bfs",
+        "exp06b:python:tree_count_rec",
+        "exp06b:python:tree_count_stack",
+        "exp06b:python:tree_leaf_count_wrong",
+        "exp06b:python:tree_leaf_sum",
+        "exp06b:python:tree_left_spine_len",
+        "exp06b:python:tree_max_val",
+        "exp06b:python:tree_sum_bfs",
+        "exp06b:python:tree_sum_rec",
+        "exp06b:python:tree_sum_stack"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:5d0b75588c4a",
+      "families": [
+        "clean.drop_none_values",
+        "filter.even_values",
+        "filter.positive_values",
+        "frequency.character_counts",
+        "frequency.count_truthy",
+        "numeric.product_values",
+        "numeric.sum_values",
+        "sorting.ascending_copy",
+        "sorting.sort_by_abs_then_value",
+        "sorting.unique_preserve_order"
+      ],
+      "family_count": 10,
+      "function_count": 51,
+      "function_ids": [
+        "exp06b:python:any_truthy",
+        "exp06b:python:ascending_copy_insertion",
+        "exp06b:python:ascending_copy_sort",
+        "exp06b:python:ascending_copy_sorted",
+        "exp06b:python:ascending_in_place",
+        "exp06b:python:character_counts_get",
+        "exp06b:python:character_counts_keys",
+        "exp06b:python:character_counts_set",
+        "exp06b:python:count_even_values",
+        "exp06b:python:count_non_none",
+        "exp06b:python:count_none_values",
+        "exp06b:python:count_positive_values",
+        "exp06b:python:count_truthy_filter",
+        "exp06b:python:count_truthy_for",
+        "exp06b:python:count_truthy_sum",
+        "exp06b:python:descending_copy",
+        "exp06b:python:drop_falsy_comp",
+        "exp06b:python:drop_none_comp",
+        "exp06b:python:drop_none_filter",
+        "exp06b:python:drop_none_for",
+        "exp06b:python:filter_even_builtin",
+        "exp06b:python:filter_even_comprehension",
+        "exp06b:python:filter_even_for",
+        "exp06b:python:filter_nonnegative",
+        "exp06b:python:filter_odd_values",
+        "exp06b:python:filter_positive_builtin",
+        "exp06b:python:filter_positive_comprehension",
+        "exp06b:python:filter_positive_for",
+        "exp06b:python:most_frequent_character",
+        "exp06b:python:product_nonzero_values",
+        "exp06b:python:product_values_divconq",
+        "exp06b:python:product_values_empty_zero",
+        "exp06b:python:product_values_for",
+        "exp06b:python:product_values_recursive",
+        "exp06b:python:product_values_while",
+        "exp06b:python:sort_abs_descending",
+        "exp06b:python:sort_abs_insertion",
+        "exp06b:python:sort_abs_key",
+        "exp06b:python:sort_abs_two_pass",
+        "exp06b:python:sort_abs_unstable_tie",
+        "exp06b:python:sum_absolute_values",
+        "exp06b:python:sum_values_builtin",
+        "exp06b:python:sum_values_fast",
+        "exp06b:python:sum_values_for",
+        "exp06b:python:sum_values_while",
+        "exp06b:python:unique_characters",
+        "exp06b:python:unique_count",
+        "exp06b:python:unique_order_dict",
+        "exp06b:python:unique_order_membership",
+        "exp06b:python:unique_order_seen",
+        "exp06b:python:unique_sorted"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:6593dba87e35",
+      "families": [
+        "seq.enumerate_ranks_dense"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:competition_ranks_for",
+        "exp06b:python:dense_ranks_count",
+        "exp06b:python:dense_ranks_for",
+        "exp06b:python:dense_ranks_map",
+        "exp06b:python:dense_ranks_zero_based"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:66a081adf31f",
+      "families": [
+        "dict.sum_dict_values_by_key"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:subtract_dicts_union",
+        "exp06b:python:sum_dicts_copy_add",
+        "exp06b:python:sum_dicts_intersection",
+        "exp06b:python:sum_dicts_two_pass",
+        "exp06b:python:sum_dicts_union_comp"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:6ff19a4b9973",
+      "families": [
+        "collections.merge_dict_right",
+        "collections.union_preserve_order"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:common_dictionary_keys",
+        "exp06b:python:concatenate_lists",
+        "exp06b:python:intersection_order",
+        "exp06b:python:merge_dict_left_wins",
+        "exp06b:python:merge_dict_operator",
+        "exp06b:python:merge_dict_unpack",
+        "exp06b:python:merge_dict_update",
+        "exp06b:python:union_order_dict",
+        "exp06b:python:union_order_seen",
+        "exp06b:python:union_order_two_phase"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:7a1dbae73c97",
+      "families": [
+        "util.digit_to_english_word"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:digit_word_dict",
+        "exp06b:python:digit_word_shifted",
+        "exp06b:python:digit_word_split",
+        "exp06b:python:digit_word_title",
+        "exp06b:python:digit_word_tuple"
+      ],
+      "has_finite_domain": true,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:7c271550c68c",
+      "families": [
+        "graph.shortest_path_length_unweighted"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:dfs_any_path_length",
+        "exp06b:python:shortest_path_bfs_queue",
+        "exp06b:python:shortest_path_frontier",
+        "exp06b:python:shortest_path_relax",
+        "exp06b:python:shortest_path_vertex_count"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:88830163d317",
+      "families": [
+        "graph.in_degree_map"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:in_degree_accumulate",
+        "exp06b:python:in_degree_comp",
+        "exp06b:python:in_degree_nested_for",
+        "exp06b:python:in_degree_nonzero_only",
+        "exp06b:python:total_degree_map"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:8acce816f6bb",
+      "families": [
+        "validation.balanced_parentheses"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:balanced_parentheses_counter",
+        "exp06b:python:balanced_parentheses_reduce",
+        "exp06b:python:balanced_parentheses_stack",
+        "exp06b:python:parentheses_counts_equal",
+        "exp06b:python:parenthesis_max_depth"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:8c7511444806",
+      "families": [
+        "util.score_to_letter_grade"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:score_grade_ascending",
+        "exp06b:python:score_grade_branches",
+        "exp06b:python:score_grade_bucket",
+        "exp06b:python:score_grade_strict",
+        "exp06b:python:score_grade_table",
+        "exp06b:python:score_pass_fail"
+      ],
+      "has_finite_domain": true,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:8deb69df45a2",
+      "families": [
+        "enc.nibble_to_hex_char"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:nibble_to_dec_str",
+        "exp06b:python:nibble_to_hex_chr",
+        "exp06b:python:nibble_to_hex_dict",
+        "exp06b:python:nibble_to_hex_index",
+        "exp06b:python:nibble_to_hex_upper"
+      ],
+      "has_finite_domain": true,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:9a8dd5e9988f",
+      "families": [
+        "matrix.main_diagonal_sum"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:anti_diag_sum",
+        "exp06b:python:diag_sum_for",
+        "exp06b:python:diag_sum_gen",
+        "exp06b:python:diag_sum_while",
+        "exp06b:python:matrix_total_sum"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:9eb95aeb9e32",
+      "families": [
+        "search.second_largest_distinct"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:second_largest_allow_dup",
+        "exp06b:python:second_largest_single_pass",
+        "exp06b:python:second_largest_sorted_set",
+        "exp06b:python:second_largest_two_pass",
+        "exp06b:python:second_smallest_distinct"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:9f94e3830ecd",
+      "families": [
+        "matrix.is_identity_matrix"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:has_unit_diagonal_only",
+        "exp06b:python:is_anti_identity",
+        "exp06b:python:is_identity_all",
+        "exp06b:python:is_identity_build",
+        "exp06b:python:is_identity_for"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:a11567079cc0",
+      "families": [
+        "comb.binomial_ncr"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:ncr_factorial",
+        "exp06b:python:ncr_multiplicative",
+        "exp06b:python:ncr_pascal_dp",
+        "exp06b:python:ncr_strict_bounds",
+        "exp06b:python:npr_loop"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:ad229af2289f",
+      "families": [
+        "parsing.ascii_digit_to_int"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:ascii_digit_builtin",
+        "exp06b:python:ascii_digit_find",
+        "exp06b:python:ascii_digit_nine_complement",
+        "exp06b:python:ascii_digit_ord",
+        "exp06b:python:ascii_digit_raw_ord"
+      ],
+      "has_finite_domain": true,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:b5f74943f65e",
+      "families": [
+        "numeric.digital_root"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:digit_sum_once",
+        "exp06b:python:digital_root_formula",
+        "exp06b:python:digital_root_mod_nine",
+        "exp06b:python:digital_root_recursive",
+        "exp06b:python:digital_root_while"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:b76ac075ab4d",
+      "families": [
+        "numeric.integer_power"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:int_power_builtin",
+        "exp06b:python:int_power_fast_exp",
+        "exp06b:python:int_power_for",
+        "exp06b:python:int_power_multiply",
+        "exp06b:python:int_power_off_by_one",
+        "exp06b:python:int_power_recursive"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:ba091d74b8ef",
+      "families": [
+        "search.binary_search_index"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:binary_search_early_linear",
+        "exp06b:python:binary_search_half_open",
+        "exp06b:python:binary_search_iterative",
+        "exp06b:python:binary_search_misses_last",
+        "exp06b:python:binary_search_one_based",
+        "exp06b:python:binary_search_recursive"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:be5af797a511",
+      "families": [
+        "sorting.k_smallest_values"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:k_largest_sorted",
+        "exp06b:python:k_smallest_insertion",
+        "exp06b:python:k_smallest_selection",
+        "exp06b:python:k_smallest_sorted",
+        "exp06b:python:k_smallest_unique"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:c1bfddf6a03d",
+      "families": [
+        "validation.is_valid_ipv4_simple"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:is_valid_ipv4_all",
+        "exp06b:python:is_valid_ipv4_leading_zero",
+        "exp06b:python:is_valid_ipv4_loop",
+        "exp06b:python:is_valid_ipv4_lt_255",
+        "exp06b:python:is_valid_ipv4_roundtrip"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:c2173eb2c52a",
+      "families": [
+        "algorithms.factorial"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:factorial_for",
+        "exp06b:python:factorial_positive_only",
+        "exp06b:python:factorial_recursive",
+        "exp06b:python:factorial_while",
+        "exp06b:python:triangular_number"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:c558c959a5a0",
+      "families": [
+        "comb.gcd_positive",
+        "comb.lcm_positive"
+      ],
+      "family_count": 2,
+      "function_count": 11,
+      "function_ids": [
+        "exp06b:python:gcd_divisor_scan",
+        "exp06b:python:gcd_euclid_rec",
+        "exp06b:python:gcd_euclid_while",
+        "exp06b:python:gcd_subtraction",
+        "exp06b:python:lcm_range_scan",
+        "exp06b:python:lcm_step_while",
+        "exp06b:python:lcm_via_gcd",
+        "exp06b:python:max_positive_pair",
+        "exp06b:python:min_positive_pair",
+        "exp06b:python:product_positive_pair",
+        "exp06b:python:smallest_common_factor"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:ca09be58527b",
+      "families": [
+        "sorting.is_sorted_nondecreasing"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:is_sorted_compare",
+        "exp06b:python:is_sorted_descending",
+        "exp06b:python:is_sorted_for",
+        "exp06b:python:is_sorted_while",
+        "exp06b:python:is_sorted_zip",
+        "exp06b:python:is_strictly_increasing"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:ca7264b2f9ff",
+      "families": [
+        "parsing.roman_symbol_value"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:roman_symbol_branch",
+        "exp06b:python:roman_symbol_dict",
+        "exp06b:python:roman_symbol_ordinal",
+        "exp06b:python:roman_symbol_tuples",
+        "exp06b:python:roman_symbol_wrong_d"
+      ],
+      "has_finite_domain": true,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:cb1b54df89eb",
+      "families": [
+        "agg.count_in_closed_interval"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:count_in_interval_comp",
+        "exp06b:python:count_in_interval_for",
+        "exp06b:python:count_in_interval_sum",
+        "exp06b:python:count_in_open_interval",
+        "exp06b:python:sum_in_closed_interval"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:cbbde442538d",
+      "families": [
+        "string.longest_common_prefix"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:lcp_horizontal",
+        "exp06b:python:lcp_length_only",
+        "exp06b:python:lcp_min_max",
+        "exp06b:python:lcp_zip_scan",
+        "exp06b:python:lcsuffix_zip"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:cc1868013b71",
+      "families": [
+        "stats.weighted_average"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:unweighted_avg_ignoring_weights",
+        "exp06b:python:weighted_avg_for",
+        "exp06b:python:weighted_avg_while",
+        "exp06b:python:weighted_avg_zip",
+        "exp06b:python:weighted_sum_div_count"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:d2a3ee765f0e",
+      "families": [
+        "set.symmetric_difference_sorted"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:intersection_sorted_ints",
+        "exp06b:python:left_diff_sorted",
+        "exp06b:python:sym_diff_two_pass",
+        "exp06b:python:sym_diff_union_minus",
+        "exp06b:python:sym_diff_xor"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:dc6f01951a7a",
+      "families": [
+        "numeric.average_values",
+        "stats.range_span"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:average_values_builtin",
+        "exp06b:python:average_values_for",
+        "exp06b:python:average_values_or_zero",
+        "exp06b:python:average_values_while",
+        "exp06b:python:endpoint_diff_abs",
+        "exp06b:python:midpoint_of_extremes",
+        "exp06b:python:range_span_builtin",
+        "exp06b:python:range_span_inclusive",
+        "exp06b:python:range_span_single_pass",
+        "exp06b:python:range_span_sorted"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:dc906504b50a",
+      "families": [
+        "clean.clip_values_to_bounds"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:clip_upper_only",
+        "exp06b:python:clip_values_for",
+        "exp06b:python:clip_values_minmax",
+        "exp06b:python:clip_values_sort3",
+        "exp06b:python:filter_in_bounds"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:e046bb248ea7",
+      "families": [
+        "agg.partition_even_odd"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:partition_even_odd_comp",
+        "exp06b:python:partition_even_odd_for",
+        "exp06b:python:partition_even_odd_sorted",
+        "exp06b:python:partition_even_odd_while",
+        "exp06b:python:partition_odd_even_comp"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:e128322adf94",
+      "families": [
+        "date.month_to_quarter"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:month_to_half",
+        "exp06b:python:month_to_quarter_branch",
+        "exp06b:python:month_to_quarter_bug",
+        "exp06b:python:month_to_quarter_div",
+        "exp06b:python:month_to_quarter_table"
+      ],
+      "has_finite_domain": true,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:e66393d83d54",
+      "families": [
+        "seq.pairwise_differences"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:pairwise_abs_diff",
+        "exp06b:python:pairwise_diff_for",
+        "exp06b:python:pairwise_diff_negated",
+        "exp06b:python:pairwise_diff_while",
+        "exp06b:python:pairwise_diff_zip"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:e87d7302cbf5",
+      "families": [
+        "conversion.flatten_one_level",
+        "conversion.strings_to_ints",
+        "matrix.row_sums"
+      ],
+      "family_count": 3,
+      "function_count": 15,
+      "function_ids": [
+        "exp06b:python:col_sums_zip",
+        "exp06b:python:flatten_comprehension",
+        "exp06b:python:flatten_extend",
+        "exp06b:python:flatten_reverse_groups",
+        "exp06b:python:flatten_sum",
+        "exp06b:python:flattened_item_count",
+        "exp06b:python:ints_to_strings",
+        "exp06b:python:row_maxes_comp",
+        "exp06b:python:row_sums_comp",
+        "exp06b:python:row_sums_for",
+        "exp06b:python:row_sums_map",
+        "exp06b:python:strings_to_ints_comprehension",
+        "exp06b:python:strings_to_ints_for",
+        "exp06b:python:strings_to_ints_map",
+        "exp06b:python:strings_to_ints_skip_invalid"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:f11c9bfcdec4",
+      "families": [
+        "seq.zip_sum_padded_zero"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:zip_diff_pad",
+        "exp06b:python:zip_sum_pad_extend",
+        "exp06b:python:zip_sum_pad_range",
+        "exp06b:python:zip_sum_pad_while",
+        "exp06b:python:zip_sum_shortest"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:f481fa29630f",
+      "families": [
+        "text.pad_left_with_char"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:pad_left_concat",
+        "exp06b:python:pad_left_or_truncate",
+        "exp06b:python:pad_left_rjust",
+        "exp06b:python:pad_left_while",
+        "exp06b:python:pad_right_ljust"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:f9317e76c546",
+      "families": [
+        "dict.filter_dict_min_value"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:filter_dict_gt",
+        "exp06b:python:filter_dict_keys_only",
+        "exp06b:python:filter_dict_min_comp",
+        "exp06b:python:filter_dict_min_filter",
+        "exp06b:python:filter_dict_min_for"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:f958360a246a",
+      "families": [
+        "dict.group_strings_by_first_char"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:count_by_first_char",
+        "exp06b:python:group_by_first_branch",
+        "exp06b:python:group_by_first_comp",
+        "exp06b:python:group_by_first_setdefault",
+        "exp06b:python:group_unique_by_first_char"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:f9a09e21007c",
+      "families": [
+        "clean.dedup_records_by_key"
+      ],
+      "family_count": 1,
+      "function_count": 5,
+      "function_ids": [
+        "exp06b:python:dedup_records_dict",
+        "exp06b:python:dedup_records_last",
+        "exp06b:python:dedup_records_seen",
+        "exp06b:python:dedup_records_while",
+        "exp06b:python:unique_field_values"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:fd373dda2690",
+      "families": [
+        "agg.running_prefix_sums",
+        "seq.cumulative_max"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:cumulative_max_for",
+        "exp06b:python:cumulative_max_slice",
+        "exp06b:python:cumulative_max_while",
+        "exp06b:python:cumulative_min_for",
+        "exp06b:python:exclusive_prefix_sums",
+        "exp06b:python:prefix_sums_for",
+        "exp06b:python:prefix_sums_slices",
+        "exp06b:python:prefix_sums_while",
+        "exp06b:python:suffix_max_for",
+        "exp06b:python:suffix_sums_for"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:ff430baf1379",
+      "families": [
+        "graph.is_reachable_directed"
+      ],
+      "family_count": 1,
+      "function_count": 6,
+      "function_ids": [
+        "exp06b:python:is_direct_edge",
+        "exp06b:python:is_reachable_bfs",
+        "exp06b:python:is_reachable_dfs_rec",
+        "exp06b:python:is_reachable_dfs_stack",
+        "exp06b:python:is_reachable_frontier",
+        "exp06b:python:is_reachable_undirected"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    }
+  ],
+  "dataset_id": "codematch_experiment_06b_expanded_v2",
+  "dataset_revision": "expanded_v2",
+  "duplicate_and_near_clone_summary": {
+    "alpha_renamed_duplicate_clusters": 5,
+    "cross_family_near_clone_clusters": 24,
+    "cross_family_near_clone_pairs": 31,
+    "exact_duplicate_clusters": 0,
+    "normalized_source_collision_clusters": 4
+  },
+  "expanded_v1_collision_resolution": {
+    "additional_alpha_collision_count": 1,
+    "additional_alpha_collisions": [
+      {
+        "alpha_hash": "e729cf96ebf169817f1db1cc3e0c61cd4ce96df18bafb5ff115cd99a0b53888f",
+        "alpha_normalized_ast_equal": true,
+        "alpha_normalized_ast_hash_a": "e729cf96ebf169817f1db1cc3e0c61cd4ce96df18bafb5ff115cd99a0b53888f",
+        "alpha_normalized_ast_hash_b": "e729cf96ebf169817f1db1cc3e0c61cd4ce96df18bafb5ff115cd99a0b53888f",
+        "classification": "alpha_renamed_duplicate",
+        "exact_source_equal": false,
+        "function_ids": [
+          "exp02x:python:unique_order_dict",
+          "exp02x:python:unique_characters"
+        ],
+        "legacy_families": [
+          "sorting.unique_preserve_order",
+          "frequency.character_counts"
+        ],
+        "legacy_roles": [
+          "equivalent_1",
+          "hard_negative_1"
+        ],
+        "legacy_splits": [
+          "dev",
+          "train"
+        ],
+        "normalized_source_hash_a": "e12116a5e1dc73cf62e70c9572466388a67518068651e686628f97b178872058",
+        "normalized_source_hash_b": "bc64aa1358ec6e22bde4282d0dcb15105182874b1c0d07ceea4c273d777dd233",
+        "normalized_source_hash_equal": false,
+        "pair": [
+          "unique_order_dict",
+          "unique_characters"
+        ],
+        "tree_sitter_structural_similarity": 1.0,
+        "v2_resolution": "Discovered by Tree-sitter alpha-normalized AST audit (missed by function-name-only hash); linked into same connected component in expanded_v2 and alias quarantined."
+      }
+    ],
+    "reported_06a_collision_count": 4,
+    "reported_06a_collisions": [
+      {
+        "alpha_normalized_ast_equal": true,
+        "alpha_normalized_ast_hash_a": "317fe73d700c6b21ab65df89c99319b19a9cdbe96b11846dea614bce0a0c5bf2",
+        "alpha_normalized_ast_hash_b": "317fe73d700c6b21ab65df89c99319b19a9cdbe96b11846dea614bce0a0c5bf2",
+        "classification": "shared_implementation_function_name_only_duplicate",
+        "exact_source_equal": false,
+        "function_ids": [
+          "exp02x:python:any_occurrence",
+          "exp02x:python:contains_target"
+        ],
+        "legacy_families": [
+          "search.count_occurrences",
+          "search.first_index"
+        ],
+        "legacy_roles": [
+          "hard_negative_1",
+          "hard_negative_1"
+        ],
+        "legacy_splits": [
+          "train",
+          "dev"
+        ],
+        "normalized_source_hash_a": "0e52c01330a0fc82d78c8ba5c2d5eddf8d87bbd3ec7724be763dec60646603c9",
+        "normalized_source_hash_b": "0e52c01330a0fc82d78c8ba5c2d5eddf8d87bbd3ec7724be763dec60646603c9",
+        "normalized_source_hash_equal": true,
+        "pair": [
+          "any_occurrence",
+          "contains_target"
+        ],
+        "tree_sitter_structural_similarity": 1.0,
+        "v2_resolution": "Linked into a single connected component in expanded_v2 split assignment; redundant alias recorded in duplicate_clusters.jsonl and quarantine.jsonl; expanded_v1 left unmodified."
+      },
+      {
+        "alpha_normalized_ast_equal": true,
+        "alpha_normalized_ast_hash_a": "cf022fbca75b2446302543bd4ce31dca0f4e62d01a4abd4d81da6e2f8b4d0c4f",
+        "alpha_normalized_ast_hash_b": "cf022fbca75b2446302543bd4ce31dca0f4e62d01a4abd4d81da6e2f8b4d0c4f",
+        "classification": "shared_implementation_function_name_only_duplicate",
+        "exact_source_equal": false,
+        "function_ids": [
+          "exp02x:python:reverse_text",
+          "exp02x:python:reversed_text_value"
+        ],
+        "legacy_families": [
+          "string.normalize_whitespace",
+          "string.palindrome_exact"
+        ],
+        "legacy_roles": [
+          "hard_negative_2",
+          "hard_negative_2"
+        ],
+        "legacy_splits": [
+          "train",
+          "test"
+        ],
+        "normalized_source_hash_a": "1c8e5488c9ee2d5e6a68d92e4277576000195a06b189fd20136c11c6980758ef",
+        "normalized_source_hash_b": "1c8e5488c9ee2d5e6a68d92e4277576000195a06b189fd20136c11c6980758ef",
+        "normalized_source_hash_equal": true,
+        "pair": [
+          "reverse_text",
+          "reversed_text_value"
+        ],
+        "tree_sitter_structural_similarity": 1.0,
+        "v2_resolution": "Linked into a single connected component in expanded_v2 split assignment; redundant alias recorded in duplicate_clusters.jsonl and quarantine.jsonl; expanded_v1 left unmodified."
+      },
+      {
+        "alpha_normalized_ast_equal": true,
+        "alpha_normalized_ast_hash_a": "c0ae1771cd90db0419357045f4c066df9648aa23aa1735d9ddc6239f7f568502",
+        "alpha_normalized_ast_hash_b": "c0ae1771cd90db0419357045f4c066df9648aa23aa1735d9ddc6239f7f568502",
+        "classification": "shared_implementation_function_name_only_duplicate",
+        "exact_source_equal": false,
+        "function_ids": [
+          "exp02x:python:min_instead_of_max",
+          "exp02x:python:min_values_builtin"
+        ],
+        "legacy_families": [
+          "minmax.max_values",
+          "minmax.min_values"
+        ],
+        "legacy_roles": [
+          "hard_negative_1",
+          "equivalent_1"
+        ],
+        "legacy_splits": [
+          "train",
+          "test"
+        ],
+        "normalized_source_hash_a": "5158faefd9c581a9b3df4ed46c8be277496f3e1d54a019225e920933186ed7b1",
+        "normalized_source_hash_b": "5158faefd9c581a9b3df4ed46c8be277496f3e1d54a019225e920933186ed7b1",
+        "normalized_source_hash_equal": true,
+        "pair": [
+          "min_instead_of_max",
+          "min_values_builtin"
+        ],
+        "tree_sitter_structural_similarity": 1.0,
+        "v2_resolution": "Linked into a single connected component in expanded_v2 split assignment; redundant alias recorded in duplicate_clusters.jsonl and quarantine.jsonl; expanded_v1 left unmodified."
+      },
+      {
+        "alpha_normalized_ast_equal": true,
+        "alpha_normalized_ast_hash_a": "e740bf8bfe2d1572498438d2527c6d938be058f8f91e799f1f042b19eefb671a",
+        "alpha_normalized_ast_hash_b": "e740bf8bfe2d1572498438d2527c6d938be058f8f91e799f1f042b19eefb671a",
+        "classification": "shared_implementation_function_name_only_duplicate",
+        "exact_source_equal": false,
+        "function_ids": [
+          "exp02x:python:max_instead_of_min",
+          "exp02x:python:max_values_builtin"
+        ],
+        "legacy_families": [
+          "minmax.min_values",
+          "minmax.max_values"
+        ],
+        "legacy_roles": [
+          "hard_negative_1",
+          "equivalent_1"
+        ],
+        "legacy_splits": [
+          "test",
+          "train"
+        ],
+        "normalized_source_hash_a": "af64f0f86b16f551958ae5081d4587e053d7ba949f23a8c44959e5acf1cb7aa3",
+        "normalized_source_hash_b": "af64f0f86b16f551958ae5081d4587e053d7ba949f23a8c44959e5acf1cb7aa3",
+        "normalized_source_hash_equal": true,
+        "pair": [
+          "max_instead_of_min",
+          "max_values_builtin"
+        ],
+        "tree_sitter_structural_similarity": 1.0,
+        "v2_resolution": "Linked into a single connected component in expanded_v2 split assignment; redundant alias recorded in duplicate_clusters.jsonl and quarantine.jsonl; expanded_v1 left unmodified."
+      }
+    ],
+    "v1_function_count": 120
+  },
+  "leakage_audit": {
+    "counts_by_kind": {
+      "alpha_renamed_duplicate": 0,
+      "evaluation_query_leakage": 0,
+      "exact_duplicate": 0,
+      "external_repository_provenance": 0,
+      "family": 0,
+      "near_clone": 0,
+      "normalized_source": 0,
+      "triplet_leakage": 0
+    },
+    "uncovered_similarity_limitations": [
+      "Syntactic near-clone audit uses Tree-sitter normalized AST Dice >= 0.90; semantically equivalent implementations with divergent control flow (Type-4 clones) are grouped via family_id rather than syntactic similarity.",
+      "External repository provenance leakage check applies to verified_open_source records; controlled_synthetic records share local CodeMatch authoring provenance and are separated by family and clone components.",
+      "Pre-training corpus overlap of frozen CodeT5+ with common algorithmic patterns cannot be directly audited from model weights alone."
+    ],
+    "violation_count": 0,
+    "violations": []
+  },
+  "multi_family_components": [
+    {
+      "component_id": "cc:208c3c04774d",
+      "families": [
+        "set.is_subset_list",
+        "string.is_anagram_exact"
+      ],
+      "family_count": 2,
+      "function_count": 11,
+      "function_ids": [
+        "exp06b:python:has_any_overlap_list",
+        "exp06b:python:is_anagram_balance",
+        "exp06b:python:is_anagram_lower",
+        "exp06b:python:is_anagram_sorted",
+        "exp06b:python:is_anagram_two_dicts",
+        "exp06b:python:is_proper_subset_list",
+        "exp06b:python:is_subset_all",
+        "exp06b:python:is_subset_diff",
+        "exp06b:python:is_subset_for",
+        "exp06b:python:is_subset_method",
+        "exp06b:python:same_unique_chars"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:6f2b6bd1654a",
+      "families": [
+        "search.count_occurrences",
+        "search.first_index",
+        "search.lower_bound_index"
+      ],
+      "family_count": 3,
+      "function_count": 16,
+      "function_ids": [
+        "exp06b:python:any_occurrence",
+        "exp06b:python:contains_target",
+        "exp06b:python:count_occurrences_builtin",
+        "exp06b:python:count_occurrences_for",
+        "exp06b:python:count_occurrences_sum",
+        "exp06b:python:find_first_index_for",
+        "exp06b:python:find_first_index_next",
+        "exp06b:python:find_first_index_while",
+        "exp06b:python:find_last_index",
+        "exp06b:python:first_occurrence_index",
+        "exp06b:python:lower_bound_bisect",
+        "exp06b:python:lower_bound_count",
+        "exp06b:python:lower_bound_linear",
+        "exp06b:python:lower_bound_minus_one",
+        "exp06b:python:lower_bound_recursive",
+        "exp06b:python:upper_bound_bisect"
+      ],
+      "has_finite_domain": false,
+      "split": "dev"
+    },
+    {
+      "component_id": "cc:1c5f4bc9e31a",
+      "families": [
+        "list.remove_all_occurrences",
+        "search.find_all_indices"
+      ],
+      "family_count": 2,
+      "function_count": 12,
+      "function_ids": [
+        "exp06b:python:find_all_indices_comp",
+        "exp06b:python:find_all_indices_descending",
+        "exp06b:python:find_all_indices_filter",
+        "exp06b:python:find_all_indices_for",
+        "exp06b:python:find_all_indices_while",
+        "exp06b:python:find_nonmatching_indices",
+        "exp06b:python:remove_all_comp",
+        "exp06b:python:remove_all_filter",
+        "exp06b:python:remove_all_for",
+        "exp06b:python:remove_all_inplace",
+        "exp06b:python:remove_all_while",
+        "exp06b:python:remove_first_only"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:3f636260740e",
+      "families": [
+        "string.normalize_whitespace",
+        "string.palindrome_exact",
+        "text.camel_to_snake"
+      ],
+      "family_count": 3,
+      "function_count": 15,
+      "function_ids": [
+        "exp06b:python:camel_to_kebab",
+        "exp06b:python:camel_to_lower_only",
+        "exp06b:python:camel_to_snake_for",
+        "exp06b:python:camel_to_snake_gen",
+        "exp06b:python:camel_to_snake_while",
+        "exp06b:python:normalize_whitespace_scan",
+        "exp06b:python:normalize_whitespace_split",
+        "exp06b:python:normalize_whitespace_tokens",
+        "exp06b:python:palindrome_all_pairs",
+        "exp06b:python:palindrome_casefold",
+        "exp06b:python:palindrome_reverse",
+        "exp06b:python:palindrome_two_pointer",
+        "exp06b:python:reverse_text",
+        "exp06b:python:reversed_text_value",
+        "exp06b:python:trim_whitespace_only"
+      ],
+      "has_finite_domain": false,
+      "split": "test"
+    },
+    {
+      "component_id": "cc:2902f5556ed0",
+      "families": [
+        "minmax.max_values",
+        "minmax.min_values"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:max_instead_of_min",
+        "exp06b:python:max_values_builtin",
+        "exp06b:python:max_values_for",
+        "exp06b:python:max_values_or_none",
+        "exp06b:python:max_values_sorted",
+        "exp06b:python:min_instead_of_max",
+        "exp06b:python:min_values_builtin",
+        "exp06b:python:min_values_for",
+        "exp06b:python:min_values_or_zero",
+        "exp06b:python:min_values_sorted"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:5a7eb67ee3e6",
+      "families": [
+        "tree.leaf_count",
+        "tree.node_count",
+        "tree.value_sum"
+      ],
+      "family_count": 3,
+      "function_count": 15,
+      "function_ids": [
+        "exp06b:python:internal_node_count_rec",
+        "exp06b:python:leaf_count_bfs",
+        "exp06b:python:leaf_count_or_bug",
+        "exp06b:python:leaf_count_rec",
+        "exp06b:python:leaf_count_stack",
+        "exp06b:python:tree_count_bfs",
+        "exp06b:python:tree_count_rec",
+        "exp06b:python:tree_count_stack",
+        "exp06b:python:tree_leaf_count_wrong",
+        "exp06b:python:tree_leaf_sum",
+        "exp06b:python:tree_left_spine_len",
+        "exp06b:python:tree_max_val",
+        "exp06b:python:tree_sum_bfs",
+        "exp06b:python:tree_sum_rec",
+        "exp06b:python:tree_sum_stack"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:5d0b75588c4a",
+      "families": [
+        "clean.drop_none_values",
+        "filter.even_values",
+        "filter.positive_values",
+        "frequency.character_counts",
+        "frequency.count_truthy",
+        "numeric.product_values",
+        "numeric.sum_values",
+        "sorting.ascending_copy",
+        "sorting.sort_by_abs_then_value",
+        "sorting.unique_preserve_order"
+      ],
+      "family_count": 10,
+      "function_count": 51,
+      "function_ids": [
+        "exp06b:python:any_truthy",
+        "exp06b:python:ascending_copy_insertion",
+        "exp06b:python:ascending_copy_sort",
+        "exp06b:python:ascending_copy_sorted",
+        "exp06b:python:ascending_in_place",
+        "exp06b:python:character_counts_get",
+        "exp06b:python:character_counts_keys",
+        "exp06b:python:character_counts_set",
+        "exp06b:python:count_even_values",
+        "exp06b:python:count_non_none",
+        "exp06b:python:count_none_values",
+        "exp06b:python:count_positive_values",
+        "exp06b:python:count_truthy_filter",
+        "exp06b:python:count_truthy_for",
+        "exp06b:python:count_truthy_sum",
+        "exp06b:python:descending_copy",
+        "exp06b:python:drop_falsy_comp",
+        "exp06b:python:drop_none_comp",
+        "exp06b:python:drop_none_filter",
+        "exp06b:python:drop_none_for",
+        "exp06b:python:filter_even_builtin",
+        "exp06b:python:filter_even_comprehension",
+        "exp06b:python:filter_even_for",
+        "exp06b:python:filter_nonnegative",
+        "exp06b:python:filter_odd_values",
+        "exp06b:python:filter_positive_builtin",
+        "exp06b:python:filter_positive_comprehension",
+        "exp06b:python:filter_positive_for",
+        "exp06b:python:most_frequent_character",
+        "exp06b:python:product_nonzero_values",
+        "exp06b:python:product_values_divconq",
+        "exp06b:python:product_values_empty_zero",
+        "exp06b:python:product_values_for",
+        "exp06b:python:product_values_recursive",
+        "exp06b:python:product_values_while",
+        "exp06b:python:sort_abs_descending",
+        "exp06b:python:sort_abs_insertion",
+        "exp06b:python:sort_abs_key",
+        "exp06b:python:sort_abs_two_pass",
+        "exp06b:python:sort_abs_unstable_tie",
+        "exp06b:python:sum_absolute_values",
+        "exp06b:python:sum_values_builtin",
+        "exp06b:python:sum_values_fast",
+        "exp06b:python:sum_values_for",
+        "exp06b:python:sum_values_while",
+        "exp06b:python:unique_characters",
+        "exp06b:python:unique_count",
+        "exp06b:python:unique_order_dict",
+        "exp06b:python:unique_order_membership",
+        "exp06b:python:unique_order_seen",
+        "exp06b:python:unique_sorted"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:6ff19a4b9973",
+      "families": [
+        "collections.merge_dict_right",
+        "collections.union_preserve_order"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:common_dictionary_keys",
+        "exp06b:python:concatenate_lists",
+        "exp06b:python:intersection_order",
+        "exp06b:python:merge_dict_left_wins",
+        "exp06b:python:merge_dict_operator",
+        "exp06b:python:merge_dict_unpack",
+        "exp06b:python:merge_dict_update",
+        "exp06b:python:union_order_dict",
+        "exp06b:python:union_order_seen",
+        "exp06b:python:union_order_two_phase"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:c558c959a5a0",
+      "families": [
+        "comb.gcd_positive",
+        "comb.lcm_positive"
+      ],
+      "family_count": 2,
+      "function_count": 11,
+      "function_ids": [
+        "exp06b:python:gcd_divisor_scan",
+        "exp06b:python:gcd_euclid_rec",
+        "exp06b:python:gcd_euclid_while",
+        "exp06b:python:gcd_subtraction",
+        "exp06b:python:lcm_range_scan",
+        "exp06b:python:lcm_step_while",
+        "exp06b:python:lcm_via_gcd",
+        "exp06b:python:max_positive_pair",
+        "exp06b:python:min_positive_pair",
+        "exp06b:python:product_positive_pair",
+        "exp06b:python:smallest_common_factor"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:dc6f01951a7a",
+      "families": [
+        "numeric.average_values",
+        "stats.range_span"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:average_values_builtin",
+        "exp06b:python:average_values_for",
+        "exp06b:python:average_values_or_zero",
+        "exp06b:python:average_values_while",
+        "exp06b:python:endpoint_diff_abs",
+        "exp06b:python:midpoint_of_extremes",
+        "exp06b:python:range_span_builtin",
+        "exp06b:python:range_span_inclusive",
+        "exp06b:python:range_span_single_pass",
+        "exp06b:python:range_span_sorted"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:e87d7302cbf5",
+      "families": [
+        "conversion.flatten_one_level",
+        "conversion.strings_to_ints",
+        "matrix.row_sums"
+      ],
+      "family_count": 3,
+      "function_count": 15,
+      "function_ids": [
+        "exp06b:python:col_sums_zip",
+        "exp06b:python:flatten_comprehension",
+        "exp06b:python:flatten_extend",
+        "exp06b:python:flatten_reverse_groups",
+        "exp06b:python:flatten_sum",
+        "exp06b:python:flattened_item_count",
+        "exp06b:python:ints_to_strings",
+        "exp06b:python:row_maxes_comp",
+        "exp06b:python:row_sums_comp",
+        "exp06b:python:row_sums_for",
+        "exp06b:python:row_sums_map",
+        "exp06b:python:strings_to_ints_comprehension",
+        "exp06b:python:strings_to_ints_for",
+        "exp06b:python:strings_to_ints_map",
+        "exp06b:python:strings_to_ints_skip_invalid"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    },
+    {
+      "component_id": "cc:fd373dda2690",
+      "families": [
+        "agg.running_prefix_sums",
+        "seq.cumulative_max"
+      ],
+      "family_count": 2,
+      "function_count": 10,
+      "function_ids": [
+        "exp06b:python:cumulative_max_for",
+        "exp06b:python:cumulative_max_slice",
+        "exp06b:python:cumulative_max_while",
+        "exp06b:python:cumulative_min_for",
+        "exp06b:python:exclusive_prefix_sums",
+        "exp06b:python:prefix_sums_for",
+        "exp06b:python:prefix_sums_slices",
+        "exp06b:python:prefix_sums_while",
+        "exp06b:python:suffix_max_for",
+        "exp06b:python:suffix_sums_for"
+      ],
+      "has_finite_domain": false,
+      "split": "train"
+    }
+  ],
+  "schema_version": "2.0",
+  "seed": 1506,
+  "split_family_counts": {
+    "dev": 18,
+    "test": 17,
+    "train": 82
+  },
+  "split_function_counts": {
+    "dev": 94,
+    "test": 89,
+    "train": 417
+  },
+  "split_function_ratios": {
+    "dev": 0.1567,
+    "test": 0.1483,
+    "train": 0.695
+  },
+  "strategy": "connected_components_over_family_duplicate_normalized_alpha_nearclone_provenance",
+  "target_ratios": {
+    "dev": 0.15,
+    "test": 0.15,
+    "train": 0.7
+  }
+}

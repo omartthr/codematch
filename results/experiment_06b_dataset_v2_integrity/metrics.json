@@ -1,0 +1,77 @@
+{
+  "behavioral": {
+    "codet5p_mined_evaluated_pair_count": 326,
+    "compatible_on_tested_inputs_pair_count": 249,
+    "executed_case_count": 5326,
+    "execution_blocked_count": 5,
+    "formally_verified_positive_count": 22,
+    "generated_case_count": 5502,
+    "insufficient_evidence_count": 0,
+    "manually_reviewed_positive_count": 0,
+    "pending_human_review_queue_count": 227,
+    "tested_pair_count": 809,
+    "verified_counterexample_count": 2189,
+    "within_family_pair_count": 483,
+    "worker_error_count": 0
+  },
+  "dataset": {
+    "controlled_synthetic_function_count": 480,
+    "exact_duplicate_count": 0,
+    "existing_carried_function_count": 120,
+    "mean_implementations_per_family": 3.1282,
+    "near_clone_cluster_count": 24,
+    "near_clone_pair_count": 31,
+    "newly_added_function_count": 480,
+    "quarantined_function_count": 5,
+    "split_family_counts": {
+      "dev": 18,
+      "test": 17,
+      "train": 82
+    },
+    "split_function_counts": {
+      "dev": 94,
+      "test": 89,
+      "train": 417
+    },
+    "total_function_count": 600,
+    "unique_algorithm_strategy_count": 286,
+    "unique_family_count": 117,
+    "verified_external_function_count": 0
+  },
+  "denominators": {
+    "family_label_disagreements": "functions whose true semantic_task differs from assigned family_id (explicitly tracked hard negatives)",
+    "mean_implementations_per_family": "equivalent implementations / 117 unique families",
+    "training_dataset_acceptance_rate": "unique functions appearing in exported train triplets / total train split functions",
+    "unreviewed_contracts": "compatible unbounded-domain within-family equivalent pairs awaiting independent human review"
+  },
+  "integrity": {
+    "alpha_renamed_collision_count": 5,
+    "family_label_disagreements": 234,
+    "license_verification_failures": 0,
+    "normalized_source_collision_count": 4,
+    "source_provenance_violations": 0,
+    "split_leakage_count": 0,
+    "unreviewed_contracts": 227
+  },
+  "training_readiness": {
+    "codet5p_mined_cross_family_hard_negative_count": 146,
+    "codet5p_mined_hard_negative_pair_count": 323,
+    "dev_triplet_count": 8,
+    "dev_unique_family_count": 2,
+    "fine_tuning_ready": false,
+    "readiness_blocking_reasons": [
+      "insufficient_train_triplets:26_below_100",
+      "insufficient_unique_training_families:6_below_50",
+      "no_independent_human_reviewed_unbounded_domain_positives:only_narrow_finite_domain_formal_proofs_available"
+    ],
+    "train_triplet_count": 26,
+    "training_dataset_acceptance_rate": 0.0743,
+    "training_eligible_code_count": 31,
+    "unique_anchor_count": 6,
+    "unique_hard_negative_count": 12,
+    "unique_positive_count": 13,
+    "unique_training_family_count": 6,
+    "verified_negative_pair_count": 375,
+    "verified_positive_pair_count": 22
+  }
+}

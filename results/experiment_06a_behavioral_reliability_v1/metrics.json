@@ -1,0 +1,28 @@
+{
+  "counterexample_count": 50,
+  "declared_domain_difference_count": 1,
+  "denominators": {
+    "case_counts": "generated pair-specific cases",
+    "export_rate_per_reviewed_pair": "eligible examined pairs; triplets may exceed pairs in larger runs"
+  },
+  "executed_case_count": 86,
+  "execution_eligible_pair_count": 8,
+  "export_rate_per_reviewed_pair": 0.0,
+  "exported_dev_triplet_count": 0,
+  "exported_train_triplet_count": 0,
+  "exported_unique_anchor_count": 0,
+  "exported_unique_family_count": 0,
+  "exported_unique_hard_negative_count": 0,
+  "exported_unique_positive_count": 0,
+  "generated_case_count": 91,
+  "generation_and_execution_seconds": 40.324,
+  "insufficient_evidence_pair_count": 0,
+  "manual_review_pair_count": 2,
+  "negative_pair_count": 6,
+  "outside_shared_domain_case_count": 5,
+  "pair_count": 8,
+  "positive_training_pair_count": 0,
+  "split_leakage_count": 4,
+  "suspected_label_issue_count": 0,
+  "valid_shared_domain_case_count": 86
+}

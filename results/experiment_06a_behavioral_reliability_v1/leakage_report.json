@@ -1,0 +1,53 @@
+{
+  "violation_count": 4,
+  "violations": [
+    {
+      "function_ids": [
+        "exp02x:python:any_occurrence",
+        "exp02x:python:contains_target"
+      ],
+      "key": "0e52c01330a0fc82d78c8ba5c2d5eddf8d87bbd3ec7724be763dec60646603c9",
+      "kind": "normalized_source_hash",
+      "splits": [
+        "dev",
+        "train"
+      ]
+    },
+    {
+      "function_ids": [
+        "exp02x:python:reverse_text",
+        "exp02x:python:reversed_text_value"
+      ],
+      "key": "1c8e5488c9ee2d5e6a68d92e4277576000195a06b189fd20136c11c6980758ef",
+      "kind": "normalized_source_hash",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "function_ids": [
+        "exp02x:python:min_instead_of_max",
+        "exp02x:python:min_values_builtin"
+      ],
+      "key": "5158faefd9c581a9b3df4ed46c8be277496f3e1d54a019225e920933186ed7b1",
+      "kind": "normalized_source_hash",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "function_ids": [
+        "exp02x:python:max_instead_of_min",
+        "exp02x:python:max_values_builtin"
+      ],
+      "key": "af64f0f86b16f551958ae5081d4587e053d7ba949f23a8c44959e5acf1cb7aa3",
+      "kind": "normalized_source_hash",
+      "splits": [
+        "test",
+        "train"
+      ]
+    }
+  ]
+}

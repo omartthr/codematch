@@ -1,0 +1,19 @@
+{
+  "counts_by_kind": {
+    "alpha_renamed_duplicate": 0,
+    "evaluation_query_leakage": 0,
+    "exact_duplicate": 0,
+    "external_repository_provenance": 0,
+    "family": 0,
+    "near_clone": 0,
+    "normalized_source": 0,
+    "triplet_leakage": 0
+  },
+  "uncovered_similarity_limitations": [
+    "Syntactic near-clone audit uses Tree-sitter normalized AST Dice >= 0.90; semantically equivalent implementations with divergent control flow (Type-4 clones) are grouped via family_id rather than syntactic similarity.",
+    "External repository provenance leakage check applies to verified_open_source records; controlled_synthetic records share local CodeMatch authoring provenance and are separated by family and clone components.",
+    "Pre-training corpus overlap of frozen CodeT5+ with common algorithmic patterns cannot be directly audited from model weights alone."
+  ],
+  "violation_count": 0,
+  "violations": []
+}

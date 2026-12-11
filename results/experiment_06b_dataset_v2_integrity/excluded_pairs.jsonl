@@ -1,0 +1,43 @@
+{"candidate_quarantine_reason": "legacy_v1_alpha_duplicate_of:unique_order_dict", "candidate_review_status": "quarantined", "pair": ["exp06b:python:character_counts_get", "exp06b:python:unique_characters"], "reason": "execution_blocked_default_deny_registry"}
+{"candidate_quarantine_reason": "legacy_v1_duplicate_alias_of:min_values_builtin", "candidate_review_status": "quarantined", "pair": ["exp06b:python:max_values_builtin", "exp06b:python:min_instead_of_max"], "reason": "execution_blocked_default_deny_registry"}
+{"candidate_quarantine_reason": "legacy_v1_duplicate_alias_of:max_values_builtin", "candidate_review_status": "quarantined", "pair": ["exp06b:python:min_values_builtin", "exp06b:python:max_instead_of_min"], "reason": "execution_blocked_default_deny_registry"}
+{"candidate_quarantine_reason": "legacy_v1_duplicate_alias_of:contains_target", "candidate_review_status": "quarantined", "pair": ["exp06b:python:count_occurrences_builtin", "exp06b:python:any_occurrence"], "reason": "execution_blocked_default_deny_registry"}
+{"candidate_quarantine_reason": "legacy_v1_duplicate_alias_of:reverse_text", "candidate_review_status": "quarantined", "pair": ["exp06b:python:palindrome_reverse", "exp06b:python:reversed_text_value"], "reason": "execution_blocked_default_deny_registry"}
+{"pair": ["exp06b:python:days_in_month_tuple", "exp06b:python:days_in_month_sets"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:days_in_month_tuple", "exp06b:python:days_in_month_formula"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:hex_digit_builtin", "exp06b:python:hex_digit_ord"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:hex_digit_builtin", "exp06b:python:hex_digit_index"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:hex_digit_builtin", "exp06b:python:hex_digit_table"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:bin_str_builtin", "exp06b:python:bin_str_lsb_first"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:bin_str_builtin", "exp06b:python:bin_str_popcount"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:camel_to_snake_for", "exp06b:python:camel_to_kebab"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:camel_to_snake_for", "exp06b:python:camel_to_lower_only"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:days_in_month_tuple", "exp06b:python:days_in_month_alt_bug"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:days_in_month_tuple", "exp06b:python:days_in_month_ignore_leap"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:find_all_indices_comp", "exp06b:python:find_all_indices_descending"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:find_all_indices_comp", "exp06b:python:find_nonmatching_indices"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:hex_digit_builtin", "exp06b:python:hex_digit_letter_offset_bug"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:hex_digit_builtin", "exp06b:python:hex_digit_lower_only"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:interleave_zip", "exp06b:python:interleave_right_first"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:interleave_zip", "exp06b:python:pair_lists_as_lists"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:is_symmetric_triangle", "exp06b:python:is_constant_diagonal"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:is_symmetric_triangle", "exp06b:python:is_row_palindrome_matrix"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:merge_sorted_two_pointer", "exp06b:python:merge_sorted_in_place"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:merge_sorted_two_pointer", "exp06b:python:merge_sorted_unique"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:mode_smallest_dict", "exp06b:python:max_frequency_only"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:mode_smallest_dict", "exp06b:python:mode_largest_tie"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:nested_get_for", "exp06b:python:nested_get_falsy_bug"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:nested_get_for", "exp06b:python:nested_get_first_key"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:normalize_whitespace_split", "exp06b:python:reverse_text"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:normalize_whitespace_split", "exp06b:python:trim_whitespace_only"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:out_degree_comp", "exp06b:python:graph_total_edges"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:out_degree_comp", "exp06b:python:out_degree_unique_neighbors"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:palindrome_reverse", "exp06b:python:palindrome_casefold"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:pop_variance_two_pass", "exp06b:python:mean_abs_deviation"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:pop_variance_two_pass", "exp06b:python:sample_variance"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:remove_all_comp", "exp06b:python:remove_all_inplace"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:remove_all_comp", "exp06b:python:remove_first_only"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:scalar_mul_comp", "exp06b:python:scalar_add_comp"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:scalar_mul_comp", "exp06b:python:scalar_mul_inplace"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:valid_email_split", "exp06b:python:email_has_at"], "reason": "test_split_excluded_from_training"}
+{"pair": ["exp06b:python:valid_email_split", "exp06b:python:normalize_email"], "reason": "test_split_excluded_from_training"}

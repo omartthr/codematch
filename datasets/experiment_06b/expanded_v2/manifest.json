@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "contract_cases.jsonl": "27db8f83be1abe1ac35c8ee1a260709f9d51ab341fc97744ef4b45b3082f697e",
+    "corpus.jsonl": "1687f7142501211037a1dc1eddab5361302bac1555b8a8c09437dfb680acc07b",
+    "dataset_manifest.json": "49fa0abd688507b44fe35d151a45823670c4f129f702ee6d8157ba48154f1cf3",
+    "functions.py": "4469f0c02e3a44dd3fefc672ad532dbd48c1557105f6087e10ae23122bc93ecb",
+    "qrels.jsonl": "fa5a54f1a4036a4e748d2d8b75abce9e4dcb1e31e127bbf95c63d1091e3764c7",
+    "queries.jsonl": "d8a157aeb514bd9488b1e65d3f44224e7c1b66629649a39c98edb1655d06bda7",
+    "split_manifest.json": "8e6d37c1b65bd62a30efa08b5d58ef8b73f45df56b533913a7fff662926f25b3"
+  },
+  "counts": {
+    "functions": 600,
+    "qrels": 4631,
+    "queries": 117
+  },
+  "dataset_id": "codematch_experiment_06b_expanded_v2",
+  "revision": "expanded_v2",
+  "schema_version": "1.0"
+}

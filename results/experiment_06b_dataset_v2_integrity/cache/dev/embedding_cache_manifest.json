@@ -1,0 +1,37 @@
+{
+  "cache_key": {
+    "adapter_fingerprint": "d65dc31ac4a3c46f29335bf2379f5449c564bc5ccd7ae80fbe91e6104141af75",
+    "corpus_sha256": "9171d4fb00f7b0627b63b874177686668c2dd44b00b79772e19fe7365cb0f731",
+    "dataset_id": "codematch_experiment_06b_expanded_v2:dev",
+    "function_ids_sha256": "a2370b025a63b60f8a1c820964e513bd62d7d2bf698126f9ec440ffbcce077cb"
+  },
+  "dimension": 256,
+  "dtype": "float32",
+  "extra": {
+    "frozen_inference_only": true,
+    "split": "dev"
+  },
+  "function_count": 94,
+  "model_info": {
+    "adapter_id": "codet5p-110m-embedding-v1",
+    "device": "cpu",
+    "dimension": 256,
+    "dtype": "float32",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6"
+    },
+    "max_length": 360,
+    "model_id": "Salesforce/codet5p-110m-embedding",
+    "normalization": "model internal L2 + CodeMatch validation/re-normalization",
+    "pooling": "model CLS token -> learned linear projection",
+    "preprocessing": "original FunctionRecord.source_code; tokenizer truncation/padding",
+    "revision": "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+    "trust_remote_code": true
+  },
+  "schema_version": "1.0",
+  "vector_file": "embeddings.npz",
+  "vector_file_sha256": "9f8a8bd9b80441e55d30fb896255bd95e61ae31204e403213542c37c7a29cfce"
+}

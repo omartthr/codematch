@@ -1,0 +1,36 @@
+{
+  "artifact_hashes": {
+    "behavioral_evidence.jsonl": "163f19b9665938327bb33c361f5003cae85661bc501c277fa580e8f9f9a3991c",
+    "contrastive_dev.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "contrastive_train.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "excluded_pairs.jsonl": "fe92d6963efa3d17e7b93317bd8e759c9db232785231d8b763f1b5332a4b038c",
+    "generated_test_cases.jsonl": "a7a8c24dfe9484663f67f09486170b377bc92f5a9a970a54a250e19082a21556",
+    "label_audit.jsonl": "358508b85ba1551ba1ce5ecfb11a9f9e946523f01d5f7e5df56616433ebc8b9e",
+    "leakage_report.json": "dc5d6a8dce11416db31c1dc68afb8c05dbe7255508058098044e67cbc1974299",
+    "metrics.json": "f6bf944500daeb90460297157c490167247dc8408e1a6476f7547c0b7d9a6e41"
+  },
+  "dataset_hashes": {
+    "contract_cases.jsonl": "cd6a73cd17479c71e65bf3e69b68ea91d189169d41c5972e70ddab8f547815a6",
+    "corpus.jsonl": "16f1811531a24919a7339886666fef91f38e7aacda2d66facc728a0c2c838a64",
+    "functions.py": "7b2762bf10b6af6b4019f0b6983d8aced16f36925d413bb3355006e0e1d1356e",
+    "qrels.jsonl": "382da3e334353fd7c32be1bd374b05b75e4a70b11ca50b9c84e921e48d17001a",
+    "queries.jsonl": "60063268b3de6400d0effeb4aa708c0aea65099c781b5f86edafc143c7243f36",
+    "split_manifest.json": "0ec0532b4d2ed16313d34e68344947185e3206dca07107c02977e7277c095dc2"
+  },
+  "dataset_revision": "expanded_v1",
+  "experiment_id": "experiment_06a_behavioral_reliability_v1",
+  "pytest_version": "9.2.0",
+  "python_version": "3.11.9",
+  "registry_default_deny": true,
+  "seed": 1506,
+  "source_hashes": {
+    "behavioral_comparison.py": "2922103af852ee27b1c030b316acfadb5721d36e1358c9c71584a2422141570c",
+    "behavioral_label_validator.py": "29aa4dd6632b346cddbea919263e1ce782ab0ac9bdcf85074439b375779eaafa",
+    "behavioral_runner.py": "2e0fb787d982bd2b063c312a7526346e645469fa967d7331e2ad2126b28f31a1",
+    "behavioral_test_generator.py": "5c8b22158edc28226cb31ea4f98e44afb7e67445c58ceb910484853bdfe8a452",
+    "behavioral_worker.py": "4f0f589c238d3bd60b950f78f1534bb08f1152906251828b9004b7bc714318f9",
+    "contrastive_dataset_exporter.py": "4b2a9c3df21f9cc482471f298ed5fdce7d275ecafdca14b3dde0b7433b05de19"
+  },
+  "timeout_seconds": 2.0,
+  "worker_is_os_sandbox": false
+}

@@ -1,0 +1,73 @@
+{
+  "artifacts": {
+    "contract_cases.jsonl": "27db8f83be1abe1ac35c8ee1a260709f9d51ab341fc97744ef4b45b3082f697e",
+    "contracts.jsonl": "7b7b19ff743247e0baed00ebc10db9989f866467288821e32107435fe508a81c",
+    "corpus.jsonl": "1687f7142501211037a1dc1eddab5361302bac1555b8a8c09437dfb680acc07b",
+    "function_families.jsonl": "a3a3f18e17950b51d2905fcc67ffb127c0f2dc364d1312d848bca6a22fd0e270",
+    "functions.py": "4469f0c02e3a44dd3fefc672ad532dbd48c1557105f6087e10ae23122bc93ecb",
+    "qrels.jsonl": "fa5a54f1a4036a4e748d2d8b75abce9e4dcb1e31e127bbf95c63d1091e3764c7",
+    "quarantine.jsonl": "c860a28ef1a52695177184baa65ce57c3886b3e59127b78382c9868f81c24412",
+    "queries.jsonl": "d8a157aeb514bd9488b1e65d3f44224e7c1b66629649a39c98edb1655d06bda7",
+    "review_records.jsonl": "dbe480fa9f3d4cb6b552396162c527b97ee1f5d9029873d0b078d632cb39195a",
+    "source_manifest.jsonl": "826a79c9c6c49f95eed6e89fcf7e0536e044413a7024ad440b644cdb273a274f",
+    "split_manifest.json": "8e6d37c1b65bd62a30efa08b5d58ef8b73f45df56b533913a7fff662926f25b3"
+  },
+  "counts": {
+    "families": 117,
+    "finite_domain_families": 10,
+    "functions": 600,
+    "qrels": 4631,
+    "quarantined_functions": 5,
+    "queries": 117,
+    "unique_algorithm_strategies": 286,
+    "unique_domains": 20
+  },
+  "dataset_id": "codematch_experiment_06b_expanded_v2",
+  "dataset_revision": "expanded_v2",
+  "domain_function_counts": {
+    "basic_graph_algorithms": 26,
+    "combinatorial_algorithms": 31,
+    "data_cleaning": 25,
+    "date_and_time_transformations": 25,
+    "dictionary_operations": 30,
+    "encoding_and_decoding": 30,
+    "filtering_and_aggregation": 35,
+    "list_manipulation": 27,
+    "matrix_and_array_operations": 30,
+    "numerical_operations": 43,
+    "parsing_and_validation": 36,
+    "searching": 33,
+    "sequence_transformations": 30,
+    "set_operations": 26,
+    "sorting": 31,
+    "statistical_operations": 25,
+    "string_processing": 31,
+    "text_normalization": 30,
+    "tree_traversal": 25,
+    "utility_algorithms": 31
+  },
+  "duplicate_and_near_clone_counts": {
+    "alpha_renamed_duplicate_clusters": 5,
+    "cross_family_near_clone_clusters": 24,
+    "cross_family_near_clone_pairs": 31,
+    "exact_duplicate_clusters": 0,
+    "normalized_source_collision_clusters": 4
+  },
+  "leakage_violation_count": 0,
+  "schema_version": "2.0",
+  "seed": 1506,
+  "source_type_counts": {
+    "carried_from_expanded_v1": 120,
+    "controlled_synthetic": 480
+  },
+  "split_family_counts": {
+    "dev": 18,
+    "test": 17,
+    "train": 82
+  },
+  "split_function_counts": {
+    "dev": 94,
+    "test": 89,
+    "train": 417
+  }
+}
