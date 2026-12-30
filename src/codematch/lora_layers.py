@@ -318,7 +318,8 @@ def load_native_codet5p_embedding_model(
     53-line ``CodeT5pEmbeddingModel`` while remaining 100% immune to
     ``transformers`` 4.x/5.x ``dynamic_module_utils`` breaking changes.
     """
-    from transformers import T5Config, T5EncoderModel
+    from transformers.models.t5.configuration_t5 import T5Config
+    from transformers.models.t5.modeling_t5 import T5EncoderModel
 
     class NativeCodeT5pEmbeddingModel(T5EncoderModel):
         def __init__(self, config: T5Config, embed_dim: int = 256) -> None:
