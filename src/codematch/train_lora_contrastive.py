@@ -36,6 +36,8 @@ os.environ.setdefault("USE_TF", "0")
 os.environ.setdefault("USE_FLAX", "0")
 os.environ.setdefault("TRANSFORMERS_NO_TF", "1")
 os.environ.setdefault("USE_TORCH", "1")
+# Reduce CUDA memory fragmentation on long padded code batches
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 
 import numpy as np
 import torch
@@ -102,6 +104,7 @@ class TrainingConfig:
     lora_dropout: float = 0.05
     device: str = "auto"
     use_fp16: bool = True
+    gradient_checkpointing: bool = True
     max_train_samples: int | None = None
     max_dev_samples: int | None = None
 
@@ -448,6 +451,17 @@ def train_lora_contrastive(cfg: TrainingConfig) -> dict[str, Any]:
     )
     lora_info = apply_lora_to_model(model, lora_cfg)
     model.to(device)
+    gc_enabled = False
+    if cfg.gradient_checkpointing and hasattr(model, "gradient_checkpointing_enable"):
+        # Recompute layer activations in backward instead of storing all 12 layers (cuts VRAM ~5-8x)
+        try:
+            model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+        except TypeError:
+            model.gradient_checkpointing_enable()
+            if hasattr(model, "enable_input_require_grads"):
+                model.enable_input_require_grads()
+        gc_enabled = True
+    print(f"[exp07] gradient_checkpointing={gc_enabled}", flush=True)
     print(
         f"[exp07] LoRA injected: replaced={lora_info['replaced_module_count']} "
         f"unfrozen={lora_info['unfrozen_modules']} "
@@ -473,6 +487,9 @@ def train_lora_contrastive(cfg: TrainingConfig) -> dict[str, Any]:
         f"sel={dev_epoch0['selection_score']:.4f}",
         flush=True,
     )
+
+    if device.type == "cuda":
+        torch.cuda.empty_cache()
 
     trainable_params = [p for p in model.parameters() if p.requires_grad]
     optimizer = AdamW(trainable_params, lr=cfg.learning_rate, weight_decay=cfg.weight_decay)
@@ -613,6 +630,8 @@ def train_lora_contrastive(cfg: TrainingConfig) -> dict[str, Any]:
             batch_size=max(16, cfg.batch_size),
             use_amp=use_amp,
         )
+        if device.type == "cuda":
+            torch.cuda.empty_cache()
         is_best = dev_eval["selection_score"] > best_selection_score
         if is_best:
             best_selection_score = dev_eval["selection_score"]
@@ -705,6 +724,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--seed", type=int, default=1506)
     parser.add_argument("--device", default="auto")
     parser.add_argument("--no-fp16", action="store_true")
+    parser.add_argument("--no-gradient-checkpointing", action="store_true")
     parser.add_argument("--max-train-samples", type=int, default=None)
     parser.add_argument("--max-dev-samples", type=int, default=None)
     args = parser.parse_args(argv)
@@ -728,6 +748,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         seed=args.seed,
         device=args.device,
         use_fp16=not args.no_fp16,
+        gradient_checkpointing=not args.no_gradient_checkpointing,
         max_train_samples=args.max_train_samples,
         max_dev_samples=args.max_dev_samples,
     )
