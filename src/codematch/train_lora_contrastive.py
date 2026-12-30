@@ -33,13 +33,14 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from torch.optim import AdamW
-from transformers import AutoModel, AutoTokenizer
+from transformers import AutoTokenizer
 
 from .lora_layers import (
     DEFAULT_LORA_TARGET_SUFFIXES,
     DEFAULT_TRAINABLE_MODULES,
     LoRAConfig,
     apply_lora_to_model,
+    load_native_codet5p_embedding_model,
     save_lora_adapter,
 )
 
@@ -423,12 +424,11 @@ def train_lora_contrastive(cfg: TrainingConfig) -> dict[str, Any]:
         local_files_only=cfg.local_files_only,
         trust_remote_code=False,
     )
-    model = AutoModel.from_pretrained(
+    model = load_native_codet5p_embedding_model(
         cfg.base_model_source,
         revision=cfg.base_model_revision if not Path(cfg.base_model_source).exists() else None,
         local_files_only=cfg.local_files_only,
-        trust_remote_code=True,
-    ).to(dtype=torch.float32)
+    )
     lora_cfg = LoRAConfig(
         r=cfg.lora_r,
         lora_alpha=cfg.lora_alpha,

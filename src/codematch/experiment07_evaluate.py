@@ -33,7 +33,7 @@ from .experiment06c_pipeline import (
     evaluate_frozen_baseline_on_test_split,
 )
 from .hard_negative_mining import DEFAULT_MODEL_DIR
-from .lora_layers import load_lora_adapter_into_model
+from .lora_layers import load_lora_adapter_into_model, load_native_codet5p_embedding_model
 from .model_assets import CODET5P_MODEL_ID, CODET5P_REVISION
 
 
@@ -64,7 +64,7 @@ class CodeT5P110MLoRAEmbeddingAdapter(EmbeddingAdapter):
         os.environ.setdefault("HF_MODULES_CACHE", str(runtime_cache / "modules"))
 
         import transformers
-        from transformers import AutoModel, AutoTokenizer
+        from transformers import AutoTokenizer
 
         self.base_model_dir = Path(base_model_dir).resolve()
         self.lora_adapter_dir = Path(lora_adapter_dir).resolve()
@@ -78,11 +78,10 @@ class CodeT5P110MLoRAEmbeddingAdapter(EmbeddingAdapter):
             local_files_only=True,
             trust_remote_code=False,
         )
-        self.model = AutoModel.from_pretrained(
-            str(self.base_model_dir),
+        self.model = load_native_codet5p_embedding_model(
+            self.base_model_dir,
             local_files_only=True,
-            trust_remote_code=True,
-        ).to(dtype=torch.float32)
+        )
         self.lora_load_info = load_lora_adapter_into_model(
             self.model,
             self.lora_adapter_dir,

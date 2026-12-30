@@ -22,6 +22,7 @@ from codematch.lora_layers import (
     LoRALinear,
     apply_lora_to_model,
     load_lora_adapter_into_model,
+    load_native_codet5p_embedding_model,
     merge_lora_weights,
     save_lora_adapter,
 )
@@ -207,3 +208,13 @@ def test_real_codet5p_lora_one_step_train_save_and_reload_smoke(tmp_path: Path) 
     vecs = adapter.encode_batch(["def f(x):\n    return x + 1\n", "int f(int x) { return x + 1; }"])
     assert vecs.shape == (2, 256)
     assert np.all(np.isfinite(vecs))
+
+    # Also confirm native trust_remote_code-free loader is bit-exact against official remote-code model
+    from transformers import AutoModel, AutoTokenizer
+
+    tok = AutoTokenizer.from_pretrained(str(DEFAULT_MODEL_DIR), local_files_only=True)
+    ref = AutoModel.from_pretrained(str(DEFAULT_MODEL_DIR), local_files_only=True, trust_remote_code=True).eval()
+    nat = load_native_codet5p_embedding_model(DEFAULT_MODEL_DIR, local_files_only=True).eval()
+    enc = tok(["def add(a, b):\n    return a + b\n"], padding=True, return_tensors="pt")
+    with torch.no_grad():
+        assert torch.allclose(ref(**enc), nat(**enc), atol=1e-6)

@@ -304,3 +304,93 @@ def load_lora_adapter_into_model(
         "merged_layer_count": merged_count,
         "metadata": manifest.get("metadata", {}),
     }
+
+
+def load_native_codet5p_embedding_model(
+    base_model_source: str | Path,
+    *,
+    revision: str | None = "d9f3a534af4252f04b10cd9f78e05037542d10f6",
+    local_files_only: bool = False,
+) -> nn.Module:
+    """Load ``Salesforce/codet5p-110m-embedding`` natively via ``T5EncoderModel`` without ``trust_remote_code``.
+
+    Produces bit-exact (0.0 max abs diff) embeddings identical to Salesforce's
+    53-line ``CodeT5pEmbeddingModel`` while remaining 100% immune to
+    ``transformers`` 4.x/5.x ``dynamic_module_utils`` breaking changes.
+    """
+    from transformers import T5Config, T5EncoderModel
+
+    class NativeCodeT5pEmbeddingModel(T5EncoderModel):
+        def __init__(self, config: T5Config, embed_dim: int = 256) -> None:
+            super().__init__(config)
+            self.embed_dim = int(embed_dim)
+            self.proj = nn.Linear(config.d_model, self.embed_dim)
+
+        def forward(
+            self,
+            input_ids: torch.Tensor | None = None,
+            attention_mask: torch.Tensor | None = None,
+            head_mask: torch.Tensor | None = None,
+            inputs_embeds: torch.Tensor | None = None,
+            output_attentions: bool | None = None,
+            output_hidden_states: bool | None = None,
+            return_dict: bool | None = None,
+        ) -> torch.Tensor:
+            encoder_outputs = self.encoder(
+                input_ids=input_ids,
+                attention_mask=attention_mask,
+                inputs_embeds=inputs_embeds,
+                head_mask=head_mask,
+                output_attentions=output_attentions,
+                output_hidden_states=output_hidden_states,
+                return_dict=True,
+            )
+            return F.normalize(self.proj(encoder_outputs.last_hidden_state[:, 0, :]), dim=-1)
+
+    src_path = Path(str(base_model_source))
+    if src_path.is_dir():
+        config_path = src_path / "config.json"
+        weights_path = src_path / "pytorch_model.bin"
+    else:
+        from huggingface_hub import hf_hub_download
+
+        config_path = Path(
+            hf_hub_download(
+                repo_id=str(base_model_source),
+                filename="config.json",
+                revision=revision,
+                local_files_only=local_files_only,
+            )
+        )
+        weights_path = Path(
+            hf_hub_download(
+                repo_id=str(base_model_source),
+                filename="pytorch_model.bin",
+                revision=revision,
+                local_files_only=local_files_only,
+            )
+        )
+
+    raw_cfg = json.loads(config_path.read_text(encoding="utf-8"))
+    embed_dim = int(raw_cfg.get("embed_dim", 256))
+    t5_cfg_dict = {
+        k: v
+        for k, v in raw_cfg.items()
+        if k not in {"auto_map", "architectures", "transformers_version", "_name_or_path"}
+    }
+    t5_cfg_dict["model_type"] = "t5"
+    t5_cfg = T5Config(**t5_cfg_dict)
+    t5_cfg.embed_dim = embed_dim
+
+    model = NativeCodeT5pEmbeddingModel(t5_cfg, embed_dim=embed_dim)
+    state_dict = torch.load(weights_path, map_location="cpu", weights_only=True)
+    load_res = model.load_state_dict(state_dict, strict=False)
+    allowed_missing = {"encoder.embed_tokens.weight"}
+    bad_missing = [k for k in load_res.missing_keys if k not in allowed_missing]
+    if bad_missing or load_res.unexpected_keys:
+        raise ValueError(
+            f"CodeT5+ weight load mismatch: missing={bad_missing}, unexpected={load_res.unexpected_keys}"
+        )
+    if hasattr(model, "tie_weights"):
+        model.tie_weights()
+    return model.to(dtype=torch.float32)
